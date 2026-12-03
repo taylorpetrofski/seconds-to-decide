@@ -488,8 +488,8 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .stage--review.is-lit { border-color: var(--red); background: rgba(232, 69, 107, .08); }
 .stage .conf { font-family: var(--mono); font-size: 12px; font-weight: 600; color: var(--red); border: 1px solid var(--red); padding: 2px 6px; opacity: 0; transition: opacity .3s ease; }
 .pg[data-step="4"] .stage .conf { opacity: 1; }
-.pg__readout { min-height: 170px; position: relative; }
-.pg__panel { position: absolute; inset: 0; opacity: 0; transition: opacity .4s ease; pointer-events: none; }
+.pg__readout { display: grid; position: relative; }
+.pg__panel { grid-area: 1 / 1; opacity: 0; transition: opacity .4s ease; pointer-events: none; }
 .pg__panel.is-on { opacity: 1; pointer-events: auto; }
 .timebar { display: flex; height: 26px; gap: 2px; margin: 10px 0 8px; }
 .timebar span { display: block; height: 100%; background: var(--line-soft); position: relative; overflow: hidden; }
@@ -630,13 +630,14 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .stages li.done::after { border-top-color: var(--bone); }
 .stages li.now { color: var(--red); font-weight: 600; }
 .stages li.now::before { background: var(--red); border-color: var(--red); box-shadow: 0 0 0 4px rgba(232,69,107,.2); }
-.law__body { padding: 8px 20px 18px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 14px 28px; }
-@media (max-width: 760px) { .law__body { grid-template-columns: minmax(0, 1fr); } }
-.law__field span { display: block; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); margin-bottom: 3px; }
-.law__field p { margin: 0; font-family: var(--sans); font-size: 14.5px; line-height: 1.5; color: var(--body); }
+.law__body { padding: 4px 20px 18px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; }
+.law__field { display: grid; grid-template-columns: minmax(0, 180px) minmax(0, 1fr); gap: 4px 24px; padding: 13px 0; border-bottom: 1px dashed var(--line-soft); }
+@media (max-width: 760px) { .law__field { grid-template-columns: minmax(0, 1fr); } }
+.law__field span { display: block; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); padding-top: 1px; }
+.law__field p { margin: 0; font-family: var(--sans); font-size: 14.5px; line-height: 1.55; color: var(--body); max-width: 80ch; }
 .law__field--wide { grid-column: 1 / -1; }
 .law__field p b { color: var(--bone); font-weight: 600; }
-.law__excerpt { grid-column: 1 / -1; border-left: 2px solid var(--line); padding-left: 14px; font-family: var(--serif); font-style: italic; font-size: 16.5px; color: var(--bone); }
+.law__excerpt { margin: 16px 0 0; border-left: 2px solid var(--line); padding-left: 14px; font-family: var(--serif); font-style: italic; font-size: 16.5px; color: var(--bone); }
 .law__foot { padding: 12px 20px 16px; border-top: 1px dashed var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .law__test { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); }
 .law__test b { color: var(--red); margin-left: 6px; }
@@ -648,6 +649,9 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .law-mini .s { font-family: var(--mono); font-size: 13px; letter-spacing: .01em; text-transform: none; color: var(--dim); white-space: nowrap; }
 
 /* ---------- Gap ---------- */
+.gapfig { max-width: 900px; margin: 0 auto 56px; }
+.gapfig img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+.gapfig figcaption { font-family: var(--sans); font-size: 14px; line-height: 1.55; color: var(--dim); margin-top: 10px; }
 .gap-lines { list-style: none; margin: 0 auto; padding: 0; max-width: 900px; display: grid; gap: .15em; }
 .gap-lines li { font-family: var(--display); font-weight: 800; letter-spacing: -.02em; line-height: 1.06; font-size: clamp(32px, 5vw, 66px); color: var(--faint); }
 .gap-lines li.is-final { color: var(--bone); margin-top: .45em; }
@@ -1047,8 +1051,6 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="col">
       <h3 class="minihead">How we calculate these numbers</h3>
       <p class="note">The site counts each person once, using their most recent play, and reports a 95% confidence interval for each round using the Wilson score method. A wide interval means the group is still too small for a firm conclusion.</p>
-      <h3 class="minihead">What other research has found</h3>
-      <p class="note">Lauren Kahn and Michael Horowitz measured the same two errors in a 2026 study. Participants identified aircraft as friendly or enemy and then received advice from an algorithm. Members of the public accepted wrong advice in 9 percent of trials and West Point cadets in about 4 percent, but both groups rejected correct advice about 45 percent of the time. The study set no time limit, so it cannot tell us how crews would perform with only a few seconds.</p>
     </div>
   </div>
 </section>
@@ -1118,7 +1120,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     </div>
     <div class="quiz" id="quiz"></div>
     <div class="quiz-foot"><span class="mono-label" id="quizScore">0 of 5 answered</span><button class="btn" type="button" id="quizReset">Reset cards</button></div>
-    <div class="takeaway"><p>The directive regulates autonomy in weapons, not AI. It covers a 1980s gun with no AI, but not software that only recommends targets.</p></div>
+    <div class="takeaway"><p>The directive regulates autonomy in weapons, not AI. It covers a 1980s shipboard gun that fires on its own without AI, but not standalone software that only recommends targets.</p></div>
   </div>
 </section>
 
@@ -1246,6 +1248,10 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
 <section class="band" id="gap">
   <div class="band__inner">
     <div class="layer">The gap</div>
+    <figure class="gapfig" id="cadetChart">
+      <img src="images/cadet-chart.png" alt="Bar chart: the general public accepted wrong algorithm advice in 9.0 percent of trials and West Point cadets in 3.9 percent; both rejected correct advice about 45 percent of the time" loading="lazy" onerror="if (!this.dataset.tried) { this.dataset.tried = '1'; this.src = 'images/cadet-chart.jpg'; } else { this.closest('figure').hidden = true; }">
+      <figcaption>In a 2026 study, people who identified aircraft with an algorithm’s help made both kinds of mistakes, and military training reduced only one of them. Nothing in the directive requires anyone to measure these rates for real crews. Source: Kahn &amp; Horowitz, “What Is Human in Judgment?” (2026).</figcaption>
+    </figure>
     <ul class="gap-lines">
       <li>The directive requires "appropriate levels of human judgment over the use of force."</li>
       <li>Before fielding, it also requires a demonstration that people can exercise that judgment.</li>
@@ -1448,7 +1454,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <p>A benchmark would have required testers to find out, before deployment, whether these crews could tell a friendly aircraft from a missile in the time they would have. If they could not, the judgment would have to move earlier, into the mode settings and identification rules, where people have time to exercise it.</p>
     </div>
     <p class="note col" style="margin-top:28px">Patriot used rule-based automation, not machine learning. We include it because investigators documented it well and it shows the same human-control problem.</p>
-    <div class="page-next"><a class="textlink" href="#cases">← Back to the story</a><a class="textlink" href="#law-summary">What the directive says →</a></div>
+    <div class="page-next"><a class="textlink" href="#cases">← Back to the story</a><a class="textlink" href="#legislation">The rest of the law →</a></div>
   </div>
 </section>
 </div>
@@ -1470,7 +1476,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <button class="fbtn" type="button" data-filter="soft" aria-pressed="false">Non-binding &amp; international</button>
     </div>
     <div class="laws" id="laws"></div>
-    <div class="page-next"><a class="textlink" href="#law-summary">← What the directive says</a><a class="textlink" href="#methods">Methods and sources →</a></div>
+    <div class="page-next"><a class="textlink" href="#patriot">← The Patriot case</a><a class="textlink" href="#methods">Methods and sources →</a></div>
   </div>
 </section>
 </div>
@@ -1549,7 +1555,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
         <li><a href="https://automatedresearch.org/news/over-70-states-support-rolling-text-as-basis-for-negotiations/" target="_blank" rel="noopener">Automated Decision Research (a Stop Killer Robots project) on state support for the CCW text</a></li>
       </ul>
     </div>
-    <div class="page-next"><a class="textlink" href="#legislation">← The rest of the law</a><a class="textlink" href="#start">Back to the story →</a></div>
+    <div class="page-next"><a class="textlink" href="#legislation">← The rest of the law</a><a class="textlink" href="#start">Back to the beginning ↑</a></div>
   </div>
 </section>
 </div>
