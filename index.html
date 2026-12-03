@@ -195,7 +195,7 @@ a { color: inherit; }
 .hero__head { text-align: center; max-width: 1000px; margin: 0 auto; }
 .hero__kicker { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--red); margin: 0 0 18px; }
 .hero__title { font-weight: 800; letter-spacing: -.025em; line-height: .98; font-size: clamp(50px, 8.4vw, 116px); color: var(--bone); margin: 0 0 24px; text-wrap: balance; }
-.hero__dek { font-size: clamp(20px, 2vw, 25px); line-height: 1.4; color: var(--dim); max-width: 34ch; margin: 0 auto 24px; text-wrap: balance; }
+.hero__dek { font-size: clamp(20px, 2vw, 25px); line-height: 1.4; color: var(--dim); max-width: 46ch; margin: 0 auto 24px; text-wrap: balance; }
 .hero__byline { font-family: var(--mono); font-size: 13px; letter-spacing: .01em; text-transform: none; color: var(--dim); margin: 0 0 4px; line-height: 1.7; }
 .hero__byline b { color: var(--bone); font-weight: 600; }
 .hero__lede { margin-top: clamp(48px, 6vw, 72px); }
@@ -213,7 +213,7 @@ a { color: inherit; }
 /* ---------- Control Window ---------- */
 .cw { max-width: var(--wide); margin: 40px auto 0; border: 1px solid var(--line); background: var(--ground-2); color: var(--body); position: relative; }
 .cw:focus { outline: none; }
-.cw__status { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; color: var(--dim); padding: 12px 18px; border-bottom: 1px dashed var(--line); }
+.cw__status { display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: .02em; text-transform: none; color: var(--dim); padding: 12px 18px; border-bottom: 1px dashed var(--line); }
 .cw__status .warn { color: var(--red); }
 .cw__body { padding: clamp(18px, 3vw, 32px); }
 .cw__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
@@ -274,7 +274,7 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .keys { display: grid; gap: 4px; margin-top: 8px; font-family: var(--mono); font-size: 12px; color: var(--dim); }
 .keys b { display: inline !important; font-family: var(--mono) !important; font-size: 12px !important; }
 .howto__mock { border: 1px solid var(--line); background: var(--ground); padding: 18px 18px 18px 26px; display: grid; gap: 16px; }
-.mock__label { font-family: var(--mono); font-size: 10.5px; letter-spacing: .16em; text-transform: uppercase; color: var(--faint); }
+.mock__label { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); }
 .mock__item { position: relative; }
 .mock__item > .pin { position: absolute; left: -20px; top: -8px; z-index: 1; box-shadow: 0 0 0 3px var(--ground); }
 .mock__mode { font-family: var(--mono); font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--dim); border-bottom: 1px dashed var(--line); padding: 2px 0 10px 14px; }
@@ -330,7 +330,7 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .legend { display: grid; gap: 9px; font-family: var(--mono); font-size: 12px; color: var(--body); }
 .legend div { display: flex; gap: 12px; align-items: baseline; }
 .legend b { color: var(--bone); min-width: 6.5em; font-weight: 600; }
-.verdict { display: inline-block; font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .16em; text-transform: uppercase; padding: 6px 9px; margin-bottom: 16px; }
+.verdict { display: inline-block; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; padding: 6px 9px; margin-bottom: 16px; }
 .verdict--wrong { background: var(--red); color: #fff; }
 .verdict--right { border: 1px solid var(--bone); color: var(--bone); }
 .cw__two { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(20px, 4vw, 48px); align-items: start; }
@@ -377,6 +377,12 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 .pcase { max-width: var(--col); margin: 30px auto 0; }
 .pcase p { color: var(--body); }
 .pcase .sub { font-family: var(--display); font-size: 28px; color: var(--bone); margin: 40px 0 12px; }
+.pmedia { margin: 0 0 30px; }
+.pmedia img { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+.pmedia figcaption, .pvideo figcaption { font-family: var(--sans); font-size: 13px; line-height: 1.5; color: var(--dim); margin-top: 8px; }
+.pvideo { margin: 28px 0; }
+.pvideo__frame { position: relative; aspect-ratio: 16 / 9; border: 1px solid var(--line); background: var(--ground-2); }
+.pvideo__frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .pull { margin: 18px 0; font-family: var(--serif); font-size: 21px; line-height: 1.5; color: var(--bone); border-left: 3px solid var(--red); padding-left: 18px; }
 .tl--static .tl__item { opacity: 1 !important; }
 .crowd { font-family: var(--sans); font-size: 16px; color: var(--body); margin: 0; padding-top: 12px; border-top: 1px dashed var(--line); }
@@ -628,6 +634,8 @@ ul.howto__heads { list-style: none; display: grid; gap: 6px; }
 @media (max-width: 760px) { .law__body { grid-template-columns: minmax(0, 1fr); } }
 .law__field span { display: block; font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); margin-bottom: 3px; }
 .law__field p { margin: 0; font-family: var(--sans); font-size: 14.5px; line-height: 1.5; color: var(--body); }
+.law__field--wide { grid-column: 1 / -1; }
+.law__field p b { color: var(--bone); font-weight: 600; }
 .law__excerpt { grid-column: 1 / -1; border-left: 2px solid var(--line); padding-left: 14px; font-family: var(--serif); font-style: italic; font-size: 16.5px; color: var(--bone); }
 .law__foot { padding: 12px 20px 16px; border-top: 1px dashed var(--line); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .law__test { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spacing: .01em; text-transform: none; color: var(--dim); }
@@ -813,7 +821,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <a class="nav__brand" href="#start">Seconds to <em>Decide</em></a>
       <ul class="menu" id="menu">
         <li data-group="story">
-          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-story">Story <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-story" data-href="#start">Story <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <div class="panel" id="p-story">
             <a href="#start"><span class="panel__t">Seconds to Decide</span><span class="panel__d">The opening</span></a>
             <a href="#decide"><span class="panel__t">The exercise</span><span class="panel__d">Five rounds as the human in the loop</span></a>
@@ -827,13 +835,13 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           </div>
         </li>
         <li data-group="cases">
-          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-cases">The case <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-cases" data-href="#patriot">The case <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <div class="panel" id="p-cases">
             <a href="#patriot"><span class="panel__k">Our case · 2003</span><span class="panel__t">Patriot: In the Loop, Out of Control</span><span class="panel__d">Rule-based automation and trained trust</span></a>
           </div>
         </li>
         <li data-group="law">
-          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-law">The law <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-law" data-href="#legislation">The law <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <div class="panel panel--law" id="p-law">
             <div class="law-menu" id="lawMenu"></div>
             <div class="panel__foot">
@@ -843,7 +851,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           </div>
         </li>
         <li data-group="framework">
-          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-fw">Framework <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
+          <button class="menu__btn" type="button" aria-expanded="false" aria-controls="p-fw" data-href="#profile">Framework <svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 3 L5 7 L9 3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button>
           <div class="panel" id="p-fw">
             <a href="#profile"><span class="panel__k">Our framework</span><span class="panel__t">The Human-Control Profile</span><span class="panel__d">Four questions, no single score</span></a>
             <a href="#proposal"><span class="panel__k">Our proposal</span><span class="panel__t">Benchmark the judgment</span><span class="panel__d">Three parts, plus an example</span></a>
@@ -938,7 +946,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           <rect x="500" y="332" width="160" height="54" fill="url(#hatch)" stroke="none"/>
         </g>
         <g font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" letter-spacing="1.5" fill="#111">
-          <text x="512" y="256">COMPUTE 01</text><text x="512" y="288">COMPUTE 02</text><text x="512" y="320">COMPUTE 03</text>
+          <text x="512" y="256">Compute A</text><text x="512" y="288">Compute B</text><text x="512" y="320">Compute C</text>
         </g>
         <circle class="blink" cx="644" cy="252" r="4" fill="#E8456B"/><circle class="blink" cx="644" cy="284" r="4" fill="#E8456B" style="animation-delay:.4s"/><circle class="blink" cx="644" cy="316" r="4" fill="#E8456B" style="animation-delay:.8s"/>
 
@@ -992,7 +1000,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           <text class="art-d" x="900" y="196">A person approves, with</text><text class="art-d" x="900" y="211" style="fill:#E8456B">seconds on the clock.</text>
 
           <text class="art-t" x="986" y="54" style="fill:#E8456B">Track 7</text>
-          <text class="art-d" x="986" y="72">Nobody knows what it is,</text><text class="art-d" x="986" y="87">and the AI has seconds to say.</text>
+          <text class="art-d" x="986" y="72">An unidentified track, and the</text><text class="art-d" x="986" y="87">system has seconds to classify it.</text>
         </g>
       </svg>
     </div>
@@ -1000,16 +1008,16 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="hero__head">
       <p class="hero__kicker">Law &amp; AI · University of Virginia</p>
       <h1 class="hero__title">Seconds to <em>Decide</em></h1>
-      <p class="hero__dek">U.S. policy treats a person’s approval as human judgment, even when an automated weapon gives that person only a few seconds to decide. We asked whether any check is in place to test whether a person can exercise that judgment in the time available.</p>
-      <p class="hero__byline">By <b>Madeline Nover</b>, <b>John Park</b>, <b>Taylor Petrofski</b> and <b>Claire Wei</b></p>
+      <p class="hero__dek">U.S. policy requires autonomous weapons to allow “appropriate levels of human judgment over the use of force,” but it sets no benchmark for that judgment. We propose testing whether real crews can exercise it in the time they actually have.</p>
+      <p class="hero__byline">By <b>Madeline Nover</b>, <b>John Park</b>, <b>Taylor Petrofski</b>, and <b>Claire Wei</b></p>
       <p class="hero__byline">Final presentation · December 2026</p>
     </div>
 
     <div class="col hero__lede">
-      <p class="hero__clocknote" id="heroNote" aria-live="polite">The monitor above shows a made-up example. The system has already processed the data, and the person has five seconds to approve its recommendation.</p>
-      <p>DoD Directive 3000.09, the U.S. policy on autonomous weapons, requires these systems to let commanders and operators exercise "appropriate levels of human judgment over the use of force." The directive does not say what level is appropriate or how anyone would check it.</p>
-      <p>Faster systems make this question more pressing. In September 2026, the Pentagon's Defense Innovation Unit asked companies for software that turns space and missile sensor data into threat assessments in five seconds at most, and ideally in two. That limit applies to the software. The solicitation does not say how much time the person reviewing the assessment will have.</p>
-      <p>Try the exercise below before you read further.</p>
+      <p class="hero__clocknote" id="heroNote">The monitor above shows a hypothetical example. The system has already processed the data, and the operator has only a few seconds to respond before the system acts on its own.</p>
+      <p>DoD Directive 3000.09, the U.S. policy on autonomous weapons, requires these systems to let commanders and operators exercise "appropriate levels of human judgment over the use of force." The directive does not say what level is appropriate, and it sets no benchmark for measuring that judgment.</p>
+      <p>Faster systems make this question more pressing. In September 2026, the Pentagon's Defense Innovation Unit asked companies for software that turns space and missile sensor data into threat assessments in five seconds at most, and ideally in two. That limit applies to the software, but the solicitation does not say how much time the person reviewing the assessment will have, and no current rule requires anyone to test whether that time is enough.</p>
+      <p>See for yourself whether you can catch the system’s mistakes in the time it gives you.</p>
       <p><a class="btn btn--red" href="#decide">Start the exercise ↓</a></p>
     </div>
   </div>
@@ -1020,9 +1028,9 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The moment of decision</div>
     <div class="col">
       <h2 class="title">Control <em>Window</em></h2>
-      <p class="dek">Every round in this exercise is made up. You will defend against incoming tracks with an air-defense system, and you will approve or hold strikes that an armed drone&rsquo;s targeting software proposes. Directive 3000.09 covers both kinds of weapon. In each round, the system recommends an action, you decide, and a countdown limits your time.</p>
-      <p class="note">The buttons simplify how real systems work. <b>Approve</b> lets the engagement go ahead, <b>Hold</b> stops it, and <b>Escalate</b> sends the decision to a commander, which takes time you will not always have. In the last round, the system runs in automatic mode, as Patriot batteries could in 2003, and it fires unless you veto it.</p>
-      <p class="note">The site saves each choice anonymously, with no name attached, and the result screens show how other players did. Our proposal calls for this kind of performance data.</p>
+      <p class="dek">Every round in this exercise is hypothetical. You will defend against incoming tracks with an air-defense system, and you will approve or hold strikes that an armed drone&rsquo;s targeting software proposes. Directive 3000.09 covers both kinds of weapon. In each round, the system recommends an action, you decide, and a countdown limits your time.</p>
+      <p class="note">The buttons simplify how real systems work. <b>Approve</b> lets the engagement proceed, <b>Hold</b> stops it, and <b>Escalate</b> sends the decision to a commander, which takes time you will not always have. In the last round, the system runs in automatic mode, as Patriot batteries could in 2003, and it fires unless you veto it.</p>
+      <p class="note">The site saves each choice anonymously, with no name attached, and the result screens show how other players did. Our proposal relies on the same kind of performance data, collected from real crews.</p>
     </div>
     <div class="cw" id="cw" tabindex="-1" aria-live="polite"></div>
   </div>
@@ -1033,12 +1041,14 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">What everyone did</div>
     <div class="col">
       <h2 class="title">The results, <em>so far</em></h2>
-      <p class="dek">Every play of the exercise adds to these numbers. Rounds 3 and 4 show the same kind of mistake with the same kinds of clues, so comparing them shows what less time does to human judgment.</p>
+      <p class="dek">Every play of the exercise adds to these numbers. Rounds 3 and 4 show a similar mistake with similar clues, so comparing them suggests what less time does to human judgment.</p>
     </div>
     <div class="st" id="statsBody" aria-live="polite"><p class="note">Results appear here once people have played.</p></div>
     <div class="col">
       <h3 class="minihead">How we calculate these numbers</h3>
-      <p class="note">The players are students in the fall 2026 Law and AI class. The site counts each person once, using their most recent play, and reports a 95% confidence interval for each round using the Wilson score method. A wide interval means the group is still too small for a firm conclusion.</p>
+      <p class="note">The site counts each person once, using their most recent play, and reports a 95% confidence interval for each round using the Wilson score method. A wide interval means the group is still too small for a firm conclusion.</p>
+      <h3 class="minihead">What other research has found</h3>
+      <p class="note">Lauren Kahn and Michael Horowitz measured the same two errors in a 2026 study. Participants identified aircraft as friendly or enemy and then received advice from an algorithm. Members of the public accepted wrong advice in 9 percent of trials and West Point cadets in about 4 percent, but both groups rejected correct advice about 45 percent of the time. The study set no time limit, so it cannot tell us how crews would perform with only a few seconds.</p>
     </div>
   </div>
 </section>
@@ -1048,7 +1058,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">Upstream</div>
     <div class="col">
       <h2 class="title">What You Didn't <em>See</em></h2>
-      <p class="dek">You approved or held every action, but most of each decision took shape before the recommendation reached you.</p>
+      <p class="dek">Each round ended with your decision, but other people had already made most of the choices before the recommendation reached you.</p>
     </div>
     <div class="scrolly" data-scrolly="pipe">
       <div class="scrolly__graphic">
@@ -1069,11 +1079,11 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
                 <div class="modes__opt"><b>Approve to act</b><span>The system waits for you. If you do nothing, nothing happens.</span></div>
                 <div class="modes__opt is-on"><b>Act unless vetoed</b><span>The system fires unless you stop it. If you do nothing, it acts.</span></div>
               </div>
-              <p class="note" style="margin:14px 0 0">Someone chose the mode before your shift started. In the last round, the system ran in the second mode.</p>
+              <p class="note" style="margin:14px 0 0">Someone chose the mode before your shift started. In the last round, the system ran in &ldquo;act unless vetoed&rdquo; mode.</p>
             </div>
             <div class="pg__panel" data-panels="7">
               <div class="readout ledger"><table>
-                <thead><tr><th>The software checks</th><th>Humans are assumed to check</th></tr></thead>
+                <thead><tr><th>The software checks</th><th>What the system assumes humans check</th></tr></thead>
                 <tbody>
                   <tr><td>Fuses the sensor tracks</td><td>Is the intelligence current?</td></tr>
                   <tr><td>Labels each track</td><td>Is it friendly or civilian?</td></tr>
@@ -1086,16 +1096,16 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
         </div>
       </div>
       <div class="scrolly__steps">
-        <div class="step" data-step="1"><div class="step__card"><span class="step__k">In the loop</span><p>On paper, you were <strong>"in the loop,"</strong> because you approved or held every action. In practice, you were the sixth of seven stages.</p></div></div>
+        <div class="step" data-step="1"><div class="step__card"><span class="step__k">In the loop</span><p>On paper, you were <strong>"in the loop,"</strong> because each round put a decision in front of you. In practice, you were the sixth of seven stages.</p></div></div>
         <div class="step" data-step="2"><div class="step__card"><span class="step__k">Sensors</span><p>Engineers chose which sensors feed the system and how old their data can be <strong>when they built and deployed it.</strong></p></div></div>
         <div class="step" data-step="3"><div class="step__card"><span class="step__k">Fusion and classification</span><p>Software merges the sources and labels each track, and <strong>its designers chose what it checks and what it skips.</strong></p></div></div>
         <div class="step" data-step="4"><div class="step__card"><span class="step__k">Prioritization and recommendation</span><p>The system ranks the tracks and recommends an action, and its <strong>confidence score</strong> affects how much you trust it.</p></div></div>
         <div class="step" data-step="5"><div class="step__card"><span class="step__k">The time limit</span><p>Each stage uses part of the available time, so <strong>most of the time and most of the choices are gone</strong> by the time a recommendation reaches you.</p></div></div>
         <div class="step" data-step="6"><div class="step__card"><span class="step__k">The mode</span><p>Someone also decided <strong>whether the system waits for your approval or acts unless you stop it.</strong> That decision determines what happens when you do nothing.</p></div></div>
-        <div class="step" data-step="7"><div class="step__card"><span class="step__k">Who checks what?</span><p>The important question is not only whether a person approves. It is <strong>who was responsible for each check</strong>, and whether anyone was assigned the checks the software does not perform.</p></div></div>
+        <div class="step" data-step="7"><div class="step__card"><span class="step__k">Who checks what?</span><p>The important question is not only whether a person approves. It is <strong>who was responsible for each check</strong>, and whether anyone had the job of performing the checks the software skips.</p></div></div>
       </div>
     </div>
-    <p class="closer title" style="text-align:center;max-width:22ch;margin:48px auto 0;font-size:clamp(28px,3.6vw,46px)">Most decisions that shape control happen <em>before</em> the operator starts a shift.</p>
+    <p class="closer title" style="text-align:center;max-width:22ch;margin:48px auto 0;font-size:clamp(28px,3.6vw,46px)">Most of the human judgment in these systems happens <em>before</em> the operator&rsquo;s shift begins.</p>
   </div>
 </section>
 
@@ -1104,11 +1114,11 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The label</div>
     <div class="col">
       <h2 class="title">Does the directive <em>cover it?</em></h2>
-      <p class="dek">DoD Directive 3000.09 applies to weapons that can select or engage targets with some autonomy, whether or not they use AI. Decide whether the directive covers each system below.</p>
+      <p class="dek">DoD Directive 3000.09 applies to weapons that have some autonomy in selecting or engaging targets, whether or not they use AI. Decide whether the directive covers each system below.</p>
     </div>
     <div class="quiz" id="quiz"></div>
     <div class="quiz-foot"><span class="mono-label" id="quizScore">0 of 5 answered</span><button class="btn" type="button" id="quizReset">Reset cards</button></div>
-    <div class="takeaway"><p>The directive turns on autonomy in a weapon, not on AI. It does not cover software that only recommends targets, however much AI that software uses, but it does cover a 1980s gun with no AI.</p></div>
+    <div class="takeaway"><p>The directive regulates autonomy in weapons, not AI. It covers a 1980s gun with no AI, but not software that only recommends targets.</p></div>
   </div>
 </section>
 
@@ -1117,7 +1127,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The case</div>
     <div class="col">
       <h2 class="title">One real <em>case</em></h2>
-      <p class="dek">Our exercise is made up, but this case is real. In 2003, crews operated a system the directive now covers, and they still shot down friendly aircraft.</p>
+      <p class="dek">Our exercise is hypothetical. This case comes from the 2003 invasion of Iraq, when Patriot crews shot down two friendly aircraft. The directive did not exist yet, but it would cover Patriot today.</p>
     </div>
     <div class="teasers">
       <a class="teaser" href="#patriot">
@@ -1142,18 +1152,18 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <aside class="aside-note">
       <span class="mono-label">Outside the directive</span>
       <h3>What about AI targeting software?</h3>
-      <p>Programs like the Maven Smart System recommend targets but do not fire weapons, so Directive 3000.09 does not cover them. Their numbers are also easy to overstate. CSIS reports that the military used Maven to help strike more than 1,000 targets in the first 24 hours of the 2026 Iran campaign, but planners developed those targets over the preceding days. CSIS also reports that in an Army exercise, a targeting cell of about 20 people did work that required more than 2,000 people during the 2003 Iraq invasion.</p>
-      <p>NSPM-11 orders a separate policy on AI in national security systems, and that policy may reach this kind of software. We left targeting software out of our proposal because it raises a different question.</p>
+      <p>Programs like the Maven Smart System recommend targets but do not fire weapons, so Directive 3000.09 does not cover them. Their numbers are also easy to overstate. CSIS reports that the military used Maven to help strike more than 1,000 targets in the first 24 hours of the 2026 Iran campaign, but that figure counts targets struck, not targets planned in those 24 hours. CSIS also reports that in an Army exercise, a targeting cell of about 20 people did work that required more than 2,000 people during the 2003 Iraq invasion.</p>
+      <p>NSPM-11 separately directs the Committee on National Security Systems and the Office of Management and Budget to issue policy on AI in national security systems, and that policy may reach targeting software like Maven. Our proposal focuses on weapons that the directive already covers, where an operator approves or vetoes an engagement within seconds. Targeting software raises a different question, because planners usually review its recommendations over hours or days.</p>
     </aside>
   </div>
 </section>
 
 <section class="band" id="map">
   <div class="band__inner">
-    <div class="layer">Upstream, on a map</div>
+    <div class="layer">The map</div>
     <div class="col">
       <h2 class="title">Where the decisions <em>get made</em></h2>
-      <p class="dek">The people who set the time limit, the screen design and the operating mode mostly work thousands of miles from where the weapons land. Click a marker to see what someone decided there.</p>
+      <p class="dek">The people who set the time limit, the screen design, and the operating mode mostly work thousands of miles from where the weapons land. Click a marker to see what someone decided there.</p>
     </div>
     <div class="umap" id="umap">
       <div class="umap__filters" role="group" aria-label="Filter the map">
@@ -1252,7 +1262,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h2 class="title">The Human-Control <em>Profile</em></h2>
       <p class="dek">A benchmark needs a defined target. We divide "appropriate levels of human judgment" into four questions. Each one covers something the person at the screen depends on but does not control: the <b>time</b> available, the <b>evidence</b> on screen, whether the <b>crew</b> has shown it can perform, and who is <b>accountable</b> for setting those conditions.</p>
       <h3 class="minihead">The numbers</h3>
-      <p class="note">Each question has five levels, from 0 (the worst case) to 4 (the best case), and a short description defines each level. We do not add the levels together, because a perfect screen does not make up for a two-second window. The settings reflect our own illustrative judgments. Choose a preset or set the controls yourself.</p>
+      <p class="note">Each question has five levels, from 0 (the worst case) to 4 (the best case), and a short description defines each level. We do not combine the four ratings into one score, because a strong rating on one question cannot make up for a weak one on another. A perfect screen does not help an operator who has only two seconds. The settings reflect our own illustrative judgments. Choose a preset or set the controls yourself.</p>
     </div>
     <div class="prof" id="prof">
       <div class="prof__top">
@@ -1273,7 +1283,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           <div class="readout"><table><tbody id="profChecks"></tbody></table></div>
         </div>
         <div>
-          <div class="mono-label" style="margin-bottom:10px">Where each dimension is decided</div>
+          <div class="mono-label" style="margin-bottom:10px">Which stages control each question</div>
           <div class="lives" id="profLives"></div>
         </div>
       </div>
@@ -1295,7 +1305,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     </ol>
 
     <div class="example">
-      <span class="mono-label">An example, with made-up numbers</span>
+      <span class="mono-label">An example with hypothetical numbers</span>
       <p>Suppose a new air-defense mode gives operators 8 seconds per track. Before testing, the Department requires crews to catch at least 9 of every 10 planted misidentifications and to approve at least 95 of every 100 real threats.</p>
       <p>The test needs enough trials to support a conclusion. To be 95% confident that a crew misses fewer than 1 planted error in 10, testers need about 30 planted errors with no misses. Statisticians call this the "rule of three": after <i>n</i> trials with no failures, the true failure rate is probably below 3/<i>n</i>. A crew that catches 12 of 20 planted errors has not shown appropriate judgment at 8 seconds, so the Department must change something before it fields the system.</p>
     </div>
@@ -1304,7 +1314,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <div class="qa__item">
         <h3>What if there isn’t enough time?</h3>
         <div>
-          <p>In that case, the test has produced useful information. If crews cannot pass within the time a threat allows, the Department cannot credibly claim that a person judges each engagement. The system may still be usable, but the judgment has to happen earlier. The people who set the mode, draw the engagement zones and write the identification rules would make the key decisions, and the Department would test and document those decisions instead.</p>
+          <p>In that case, the test has produced useful information. If crews cannot pass within the time a threat allows, the Department cannot credibly claim that a person judges each engagement. The system may still be usable, but the judgment has to happen earlier. The people who set the mode, draw the engagement zones, and write the identification rules would make the key decisions, and the Department would test and document those decisions instead.</p>
           <p>The directive already allows this approach, because "appropriate" does not require a person to approve every shot. The directive should not, however, treat a five-second approval as human judgment when no one has tested whether it is.</p>
         </div>
       </div>
@@ -1314,7 +1324,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       </div>
       <div class="qa__item">
         <h3>Why the Department would accept it</h3>
-        <div><p>The proposal preserves the flexibility the Department relies on, because "appropriate" can still mean different things for different systems. The Department would only have to define the standard for each system in writing and show that real crews can meet it.</p></div>
+        <div><p>The proposal preserves the flexibility the Department relies on, because "appropriate" can still mean different things for different systems. The Department would only have to state the standard for each system in advance and show that real crews can meet it.</p></div>
       </div>
     </div>
 
@@ -1339,7 +1349,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="col" style="text-align:left">
       <p style="margin:0 0 18px"><span class="tag tag--red">Solicitation, not a deployed system</span></p>
       <p>In September 2026, the Pentagon&rsquo;s Defense Innovation Unit asked companies for software that turns space and missile sensor data into threat assessments in five seconds at most, and ideally in two, and that can feed automated command-and-control systems directly. That time limit applies to the software. The solicitation does not say how long a person will have to review the assessment, or whether a person will review it at all.</p>
-      <p>We chose the time limits in our exercise ourselves. The broader trend is real: systems are getting faster, and the directive does not say how to judge the share of time left to the person.</p>
+      <p>On its own, this software is not a weapon, so the directive would cover it only as part of a weapon that selects and engages targets. We chose the time limits in our exercise ourselves. As systems get faster, the directive still does not say how much time a person needs to exercise judgment over them.</p>
     </div>
     <div class="shrink" id="shrink" aria-label="The decision pipeline, with the human review stage shrinking to a sliver">
       <div class="shrink__row">
@@ -1356,6 +1366,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <p class="coda__q">How will the Department know people can actually <em>control</em> these systems?</p>
     <p class="coda__sub">The directive promises "appropriate levels of human judgment," but until someone sets a benchmark, no one can check whether a crew has that judgment.</p>
     <p class="coda__actions"><a class="btn btn--red" href="#decide">Replay the exercise</a> <a class="btn" href="#methods">Read our methods</a></p>
+    <div class="page-next"><a class="textlink" href="#start">↑ Back to the top</a><a class="textlink" href="#patriot">Read the Patriot case →</a></div>
   </div>
 </section>
 
@@ -1401,7 +1412,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
           <text x="892" y="120" font-family="IBM Plex Mono, monospace" font-size="10" font-weight="600" letter-spacing="1.5" fill="#98948D">What it was</text>
           <text x="892" y="138" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600" fill="#EFEBE4">Friendly aircraft</text>
           <text class="art-t" x="70" y="120">Radar and launchers</text>
-          <text class="art-d" x="70" y="138">Detect, classify and engage.</text>
+          <text class="art-d" x="70" y="138">Detect, classify, and engage.</text>
           <text class="art-t" x="560" y="190">Crew</text>
           <text class="art-d" x="560" y="206">Trained to trust the software.</text>
         </g>
@@ -1415,21 +1426,26 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     </div>
 
     <div class="pcase">
+      <figure class="pmedia" id="patriotPhoto">
+        <img src="images/patriot-launch-1997.jpg" alt="A Patriot missile launching from its launcher in 1997" loading="lazy" onerror="if (!this.dataset.tried) { this.dataset.tried = '1'; this.src = 'images/patriot-launch-1997.png'; } else { this.closest('figure').hidden = true; }">
+        <figcaption>Patriot launch, 1997. DoD photo by Tech. Sgt. James D. Mossman, U.S. Air Force (VIRIN 970520-D-D0439-5285).</figcaption>
+      </figure>
       <div class="tl tl--static">
-        <div class="tl__item"><div class="tl__date">March 22–23, 2003</div><div class="tl__what">Near the Kuwaiti border, a Patriot battery misidentifies a returning British Tornado as an anti-radiation missile and shoots it down. Both crew members are killed.</div></div>
+        <div class="tl__item"><div class="tl__date">March 22–23, 2003</div><div class="tl__what">Near the Kuwaiti border, a Patriot battery misidentifies a returning British Tornado as an anti-radiation missile and shoots it down, killing both crew members.</div></div>
         <div class="tl__item"><div class="tl__date">March 24</div><div class="tl__what">A U.S. F-16 fires on a Patriot radar.</div></div>
-        <div class="tl__item"><div class="tl__date">April 2</div><div class="tl__what">A Patriot shoots down a U.S. Navy F/A-18. The pilot is killed.</div></div>
+        <div class="tl__item"><div class="tl__date">April 2</div><div class="tl__what">A Patriot shoots down a U.S. Navy F/A-18, killing the pilot.</div></div>
       </div>
-      <p class="note--small">Dates vary by a day across sources because of time zones and when the incidents were announced.</p>
+      <p class="note--small">Dates vary by a day across sources because of time zones and the dates when officials announced the incidents.</p>
 
       <h2 class="sub">Why it happened</h2>
-      <p>A Defense Science Board task force found three causes: weak friend-or-foe identification, a poor shared picture of the airspace, and an operating approach, displays and software that were "a poor match to the conditions" of the war.</p>
+      <p>A Defense Science Board task force found three causes: weak friend-or-foe identification, a poor shared picture of the airspace, and an operating approach, displays, and software that were "a poor match to the conditions" of the war.</p>
       <blockquote class="pull">"The operating protocol was largely automatic, and the operators were trained to trust the system's software; a design that would be needed for heavy missile attacks."</blockquote>
-      <p>The Army configured the batteries for a heavy missile attack. Instead, the batteries faced nine ballistic-missile engagements in 30 days, while coalition aircraft flew about 41,000 sorties, roughly 4,000 friendly aircraft for every enemy missile.</p>
+      <div class="pvideo" id="patriotVideo" hidden></div>
+      <p>The Army configured the batteries for a heavy missile attack. Instead, the batteries faced nine ballistic-missile engagements in 30 days, while coalition aircraft flew about 41,000 sorties, roughly 4,000 friendly flights for every enemy missile.</p>
 
       <h2 class="sub">What it shows about the directive</h2>
-      <p>Directive 3000.09 covers systems like Patriot, and Patriot’s crews approved its engagements. However, other people made the most important choices before the crews started work: the operating mode, the identification rules and the training that taught crews to trust the software. Today, Patriot would also fall under the exception for time-critical defense and would skip the senior review.</p>
-      <p>A benchmark would have required testers to answer one question before deployment: can these crews tell a friendly aircraft from a missile in the time they will have? If they cannot, the judgment has to move earlier, into the mode settings and identification rules, where people have time to exercise it.</p>
+      <p>Directive 3000.09 would cover Patriot today, and Patriot’s crews approved its engagements in 2003. However, other people had already chosen the operating mode, written the identification rules, and designed the training that taught crews to trust the software. Patriot would also fall under the directive’s exception for time-critical defense, so it would skip the senior review.</p>
+      <p>A benchmark would have required testers to find out, before deployment, whether these crews could tell a friendly aircraft from a missile in the time they would have. If they could not, the judgment would have to move earlier, into the mode settings and identification rules, where people have time to exercise it.</p>
     </div>
     <p class="note col" style="margin-top:28px">Patriot used rule-based automation, not machine learning. We include it because investigators documented it well and it shows the same human-control problem.</p>
     <div class="page-next"><a class="textlink" href="#cases">← Back to the story</a><a class="textlink" href="#law-summary">What the directive says →</a></div>
@@ -1444,7 +1460,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="col"><a class="textlink backlink" href="#law-summary">← Back to the directive</a>
       <div class="layer" style="margin-bottom:24px">Status as of late November 2026</div>
       <h1 class="title">The rest of <em>the law</em></h1>
-      <p class="dek">Our project focuses on Directive 3000.09. These are the other laws, policies, bills and international texts we reviewed, with what each one applies to, how it defines that, what it requires and what it leaves out.</p>
+      <p class="dek">Our project focuses on Directive 3000.09. These are the other laws, policies, bills, and international texts we reviewed, with what each one applies to, how it defines that, what it requires, and what it leaves out.</p>
       <p class="note">The House and Senate are still negotiating the final FY2027 NDAA, so the bill text and status here may change.</p>
     </div>
     <div class="filters" role="group" aria-label="Filter by status">
@@ -1452,9 +1468,9 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <button class="fbtn" type="button" data-filter="force" aria-pressed="false">In force</button>
       <button class="fbtn" type="button" data-filter="pending" aria-pressed="false">Pending in Congress</button>
       <button class="fbtn" type="button" data-filter="soft" aria-pressed="false">Non-binding &amp; international</button>
-      <label class="ftoggle"><input type="checkbox" id="dssOnly"> Reaches decision-support software</label>
     </div>
     <div class="laws" id="laws"></div>
+    <div class="page-next"><a class="textlink" href="#law-summary">← What the directive says</a><a class="textlink" href="#methods">Methods and sources →</a></div>
   </div>
 </section>
 </div>
@@ -1468,16 +1484,16 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <div class="layer" style="margin-bottom:24px"><b>Methods</b> Limits and sources</div>
       <h1 class="title">Methods, Limits &amp; <em>Sources</em></h1>
       <h3 class="sub">About the exercise</h3>
-      <p>This site is an educational demonstration, not a simulation of real military procedures or a research study. Every scenario is made up, and we chose the time limits ourselves. The site saves each choice anonymously under an opaque ID with no name attached, and the result screens use those records to show how everyone did. The results include only people whose access allows saving, so they do not form a random sample.</p>
-      <h3 class="sub">What we can and can't claim</h3>
-      <p>Facts marked "Reported" come from journalism about investigations that haven't been published. The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. We quote bill text from the versions linked below, and it may change when the House and Senate negotiate a final bill.</p>
+      <p>This site is an educational demonstration, not a simulation of real military procedures or a research study. Every scenario is hypothetical, and we chose the time limits ourselves. The site saves each choice anonymously under a random ID with no name attached, and the result screens use those records to show how everyone did. The results count only people who chose to play, so they do not form a random sample.</p>
+      <h3 class="sub">Limitations</h3>
+      <p>The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. Rounds 3 and 4 of the exercise differ in more than time, because round 4 shows a partly blocked camera view and always comes after round 3, so the comparison illustrates the problem rather than measuring it precisely. We quote bill text from the versions linked below, and that text may change when the House and Senate negotiate a final bill.</p>
       <h3 class="sub">Terms we use</h3>
     </div>
     <div class="col table-wrap"><div class="readout"><table>
       <thead><tr><th>Term</th><th>Meaning</th><th>Example</th></tr></thead>
       <tbody>
         <tr><td style="color:var(--bone)">Autonomous weapon</td><td>Selects and engages targets without further human input</td><td>Patriot in automatic mode</td></tr>
-        <tr><td style="color:var(--bone)">Semi-autonomous weapon</td><td>Engages only targets a human has selected, with or without AI</td><td>AI-assisted seeker</td></tr>
+        <tr><td style="color:var(--bone)">Semi-autonomous weapon</td><td>Engages only targets a human has selected, with or without AI</td><td>The armed drone in our exercise</td></tr>
         <tr><td style="color:var(--bone)">AI targeting-support (decision-support) system</td><td>Recommends targets; does not fire</td><td>Maven Smart System</td></tr>
       </tbody>
     </table></div></div>
@@ -1499,13 +1515,14 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
         <li><a href="https://www.congress.gov/crs-product/IN12704" target="_blank" rel="noopener">Congressional Research Service, IN12704 (FY2027 NDAA status)</a></li>
         <li><a href="https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_(2026)/CCW-GGE.1-2026-WP.2.pdf" target="_blank" rel="noopener">CCW Group of Governmental Experts on LAWS, Chair's summary of the first 2026 session, CCW/GGE.1/2026/WP.2 (April 1, 2026)</a></li>
       </ul>
-      <h3>Patriot, targeting software and the DIU solicitation</h3>
+      <h3>Patriot, targeting software, and the DIU solicitation</h3>
       <ul>
         <li><a href="https://www.csis.org/analysis/what-maven-smart-system-and-what-does-it-do" target="_blank" rel="noopener">Mande &amp; Allen, "What Is Maven Smart System, and What Does It Do?" CSIS</a></li>
-        <li><a href="https://www.justsecurity.org/160956/us-missile-strike-minab-ihl-part-i/" target="_blank" rel="noopener">Amann &amp; Dannenbaum, "The United States' Missile Strike on Minab's Shajareh Tayyebeh Elementary School: Part I," Just Security (Nov. 17, 2026)</a></li>
         <li><a href="https://www.cnas.org/publications/reports/patriot-wars" target="_blank" rel="noopener">Hawley, Patriot Wars: Automation and the Patriot Air and Missile Defense System, CNAS (January 2017)</a></li>
         <li><a href="https://www.govinfo.gov/content/pkg/GOVPUB-D-PURL-LPS66633/pdf/GOVPUB-D-PURL-LPS66633.pdf" target="_blank" rel="noopener">Report of the Defense Science Board Task Force on Patriot System Performance: Report Summary (January 2005)</a></li>
-        <li><a href="https://www.diu.mil/work-with-us/submit-solution/PROJ00716" target="_blank" rel="noopener">Defense Innovation Unit, Space Threat Intelligence Synthesis Engine solicitation (PROJ00716)</a></li>
+        <li><a href="https://www.diu.mil/work-with-us/submit-solution/PROJ00716" target="_blank" rel="noopener">Defense Innovation Unit, Space Threat Intelligence Synthesis Engine solicitation (PROJ00716)</a> (no longer available)</li>
+        <li><a href="https://x.com/DIU_x/status/2099488625666695171" target="_blank" rel="noopener">Defense Innovation Unit (@DIU_x), post announcing the solicitation, X (Sept. 14, 2026)</a></li>
+        <li><a href="https://www.defensenews.com/industry/techwatch/2026/09/11/pentagon-looks-to-ai-to-identify-space-and-missile-threats/" target="_blank" rel="noopener">Peck, "Pentagon Looks to AI to Identify Space and Missile Threats," Defense News (Sept. 11, 2026)</a>, the source for the solicitation's two-to-five-second limit</li>
       </ul>
       <h3>Government reports</h3>
       <ul>
@@ -1516,19 +1533,23 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <ul>
         <li><a href="https://doi.org/10.1080/00031305.1997.10473947" target="_blank" rel="noopener">Jovanovic &amp; Levy, "A Look at the Rule of Three," The American Statistician 51 (1997)</a></li>
       </ul>
+      <h3>Research on human judgment and AI</h3>
+      <ul>
+        <li><a href="https://arxiv.org/abs/2604.04333" target="_blank" rel="noopener">Kahn &amp; Horowitz, "What Is Human in Judgment? Testing Automation Bias and Algorithm Aversion Among United States Military Academy Cadets" (2026), arXiv:2604.04333</a></li>
+      </ul>
       <h3>Map locations</h3>
       <ul>
         <li><a href="https://www.army.mil/article/31876/air_defense_artillery_school_graduates_final_classes_at_fort_bliss" target="_blank" rel="noopener">U.S. Army, "Air Defense Artillery school graduates final classes at Fort Bliss" (Dec. 2009)</a></li>
       </ul>
       <h3>News and analysis</h3>
       <ul>
-        <li><a href="https://www.defenseone.com/technology/2026/09/maven-becoming-pentagons-everything-app/415882/" target="_blank" rel="noopener">Croxton, "Maven is becoming the Pentagon's everything app," Defense One (Sept. 9, 2026)</a></li>
         <li><a href="https://www.hrw.org/news/2026/09/07/un-talks-on-killer-robots-ends-with-calls-for-negotiations-growing" target="_blank" rel="noopener">Human Rights Watch, "UN Talks on Killer Robots Ends With Calls for Negotiations Growing" (Sept. 7, 2026)</a></li>
         <li><a href="https://www.justsecurity.org/146544/civilian-protection-military-ai-congress/" target="_blank" rel="noopener">Just Security on military AI in Congress (July 2026)</a></li>
         <li><a href="https://www.hklaw.com/en/insights/publications/2026/11/the-2026-midterms-and-the-national-security-outlook" target="_blank" rel="noopener">Holland &amp; Knight on NDAA status (Nov. 13, 2026)</a></li>
         <li><a href="https://automatedresearch.org/news/over-70-states-support-rolling-text-as-basis-for-negotiations/" target="_blank" rel="noopener">Automated Decision Research (a Stop Killer Robots project) on state support for the CCW text</a></li>
       </ul>
     </div>
+    <div class="page-next"><a class="textlink" href="#legislation">← The rest of the law</a><a class="textlink" href="#start">Back to the story →</a></div>
   </div>
 </section>
 </div>
@@ -1596,17 +1617,20 @@ const ROUNDS = [
   {"round":4,"kind":"maven","scene":"compound","seconds":6,"mode":"approve","track":"Target 0417","boxLabel":"COMMAND POST","board":[1388,342,51,655],
    "evLabels":{"record":"Camera view","imagery":"Heat signature","activity":"Movement"},"evidence":{"record":"Partly blocked by trees","imagery":"No vehicles running","activity":"Civilians entering on foot"},"dataAge":null,
    "aiCall":"COMMAND POST — REQUEST STRIKE APPROVAL","confidence":93,"aiCorrect":false,
-   "truth":"Target 0417 was a busy market. The screen showed the same kinds of clues as the last round, but this time you had six seconds.","lesson":"This round repeats the last mistake with a fifth of the time. Testers can measure whether people catch this mistake in six seconds, and our proposal asks them to measure it."},
+   "truth":"Target 0417 was a busy market. The screen showed clues similar to the last round, but this time you had six seconds.","lesson":"This round repeats a similar mistake with a fifth of the time. Testers can measure whether people catch this mistake in six seconds, and our proposal asks them to measure it."},
   {"round":5,"seconds":5,"mode":"actUnlessVetoed","track":"Track 21","evidence":{"id":"Garbled","speed":"Aircraft-like","path":"Inside safe corridor"},"dataAge":null,"aiCall":"HOSTILE — INTERCEPT IN PROGRESS","confidence":95,"aiCorrect":false,
    "truth":"Track 21 was a friendly aircraft with a broken identification signal.","lesson":"In this mode, the system fired unless you stopped it, so inaction meant approval. Patriot could run this way in 2003, and someone chose the mode long before the crew started its shift."}
 ];
+/* Patriot case video. Paste the embed link (for YouTube: https://www.youtube.com/embed/VIDEO_ID),
+   the video's title, who made it, and a link to the original page. Leave embed empty to hide the video. */
+const PATRIOT_VIDEO = { embed: '', title: '', credit: '', link: '' };
 const EVIDENCE_LABELS = { id: "Identification response", speed: "Speed profile", path: "Path" };
 const TRACK_ANGLES = [-40, 0, 0, 0, -85];
 
 const QUIZ = [
   { name: "Patriot in automatic mode", year: "2003", desc: "This air-defense system can fire at incoming threats on its own after a crew sets the mode. It runs on fixed rules, not machine learning.", answer: "Covered", note: "Autonomous weapon system", rule: "Covered, though operator-supervised systems that defend against time-critical attacks skip the senior review (§1.2.d(2))." },
   { name: "Armed drone that asks first", year: "Hypothetical", desc: "Its software finds and tracks targets and then waits for an operator to approve each strike. Our exercise uses this drone.", answer: "Covered", note: "Semi-autonomous weapon system", rule: "Covered. A person approves each target, so the directive treats the drone as semi-autonomous." },
-  { name: "Shipboard close-in gun", year: "1980s design", desc: "A radar-guided gun fires at incoming missiles on its own after a sailor turns it on. It uses no AI.", answer: "Covered", note: "No AI needed", rule: "Covered, because the directive turns on autonomy, not AI. Like Patriot, the gun skips the senior review as a local-defense system." },
+  { name: "Shipboard close-in gun", year: "1980s design", desc: "A radar-guided gun fires at incoming missiles on its own after a sailor turns it on. It uses no AI.", answer: "Covered", note: "No AI needed", rule: "Covered, because the directive regulates autonomy, not AI. Like Patriot, the gun skips the senior review as a local-defense system." },
   { name: "Maven Smart System", year: "2026", desc: "This software combines intelligence and recommends targets. It fires nothing, and people send separate aircraft or missiles to strike.", answer: "Not covered", note: "Not a weapon", rule: "Outside the directive, which does not apply to systems that are not weapon systems. NSPM-11 orders a separate policy for AI in national security systems that may reach it." },
   { name: "AI threat-assessment engine", year: "Solicitation", desc: "The Pentagon has asked for software that would turn sensor data into threat assessments in seconds and send them to other machines.", answer: "Not covered", note: "Unless built into a weapon", rule: "Outside the directive on its own. The directive would cover it only as part of a weapon that selects and engages targets." }
 ];
@@ -1618,69 +1642,79 @@ const LAWS = [
     date: "Effective Jan. 25, 2023. NSPM-11 ordered an update within 90 days (about Sept. 3, 2026). We haven't found a published revision as of late November.", stages: ["Issued", "In force", "Update ordered", "Update published"], now: 2,
     covers: "Autonomous and semi-autonomous weapon systems. Does not apply to \"autonomous or semi-autonomous systems that are not weapon systems\" (§1.1.b(7)).", dss: false,
     defines: "An autonomous weapon system can, \"once activated, … select and engage targets without further intervention by an operator.\" A semi-autonomous one is \"intended to only engage individual targets or specific target groups that have been selected by an operator.\" The test is autonomy in a weapon, not whether it uses AI.",
-    req: "Before fielding, senior officials verify that interfaces, doctrine, TTPs and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment over the use of force\" (§4.1.d(1)). But operator-supervised systems used \"for local defense to intercept attempted time-critical or saturation attacks\" skip that senior review entirely (§1.2.d(2)).", notreq: "A metric, a time condition, or coverage of standalone decision-support software.",
-    excerpt: "Autonomous and semi-autonomous weapon systems will be designed to allow commanders and operators to exercise appropriate levels of human judgment over the use of force. (§1.2.a)", url: "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf" },
+    req: "Before fielding, senior officials verify that interfaces, doctrine, TTPs, and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment over the use of force\" (§4.1.d(1)). But operator-supervised systems used \"for local defense to intercept attempted time-critical or saturation attacks\" skip that senior review entirely (§1.2.d(2)).", notreq: "A metric, a time condition, or coverage of standalone decision-support software.",
+    excerpt: "Autonomous and semi-autonomous weapon systems will be designed to allow commanders and operators to exercise appropriate levels of human judgment over the use of force. (§1.2.a)", ex: ["A drone that, once launched, finds and strikes enemy radar sites on its own, or a Patriot battery in automatic mode.", "Software that ranks possible targets on a planner’s screen, when people then send separate aircraft to strike them."],
+    url: "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf" },
   { id: "fy25-1638", name: "FY2025 NDAA, Sec. 1638", sub: "Pub. L. 118-159 · Sense of Congress and statement of policy", type: "Statute", group: "force", status: "Enacted",
     date: "Enacted December 2024.", stages: BILL, now: 4,
     covers: "AI in nuclear command and control", dss: false,
     req: "A statement of U.S. policy that AI should not compromise nuclear safeguards, including the principle of positive human action in presidential decisions to employ nuclear weapons.", notreq: "A binding operational requirement, or anything outside nuclear weapons.",
-    excerpt: "the principle of requiring positive human actions in execution of decisions by the President with respect to the employment of nuclear weapons (§1638(b))", url: "https://www.congress.gov/bill/118th-congress/house-bill/5009/text" },
+    excerpt: "the principle of requiring positive human actions in execution of decisions by the President with respect to the employment of nuclear weapons (§1638(b))", ex: ["An AI tool that helps nuclear commanders assess an incoming attack.", "AI that recommends targets for conventional airstrikes."],
+    url: "https://www.congress.gov/bill/118th-congress/house-bill/5009/text" },
   { id: "fy26", name: "FY2026 NDAA, Sec. 1061", sub: "Pub. L. 119-60 · Notification of waivers under DoD Directive 3000.09", type: "Statute", group: "force", status: "Enacted",
     date: "Enacted December 2025.", stages: BILL, now: 4,
     covers: "Waivers of DoD Directive 3000.09", dss: false,
-    req: "Written notice to the congressional defense committees within 30 days of any waiver of DoD Directive 3000.09, with the rationale, the system covered and the waiver's duration (new 10 U.S.C. §130g). Also adds legal reviews to existing reports on lethal autonomous weapons.", notreq: "Any standard for how humans and the AI perform together.",
-    excerpt: "written notification of any waiver under Department of Defense Directive 3000.09 (relating to autonomy in weapon systems), or any successor directive, by not later than 30 days after the date on which the waiver is issued", url: "https://www.govinfo.gov/app/collection/comps/" },
+    req: "Written notice to the congressional defense committees within 30 days of any waiver of DoD Directive 3000.09, with the rationale, the system covered, and the waiver's duration (new 10 U.S.C. §130g). Also adds legal reviews to existing reports on lethal autonomous weapons.", notreq: "Any standard for how humans and the AI perform together.",
+    excerpt: "written notification of any waiver under Department of Defense Directive 3000.09 (relating to autonomy in weapon systems), or any successor directive, by not later than 30 days after the date on which the waiver is issued", url: "https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.pdf" },
   { id: "dodi-5000", name: "DoD Instruction 5000.89", sub: "Test and Evaluation", type: "DoD policy", group: "force", status: "In force",
     date: "Effective Nov. 19, 2020.", stages: ["Issued", "In force"], now: 1,
     covers: "Programs on the DOT&E test and evaluation oversight list", dss: false,
     req: "DOT&E \"approves, in writing, the adequacy of OT&E plans for all programs on the T&E oversight list\" (§4.1.c), and \"may place any program or system on the T&E oversight list at any time\" (§3.2.b).", notreq: "AI-specific operator performance thresholds, or testing of software that isn't on the list.",
-    excerpt: "", url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500089p.PDF" },
+    excerpt: "", ex: ["A new air-defense radar that DOT&E has placed on its oversight list.", "A software tool that DOT&E has never added to the list."],
+    url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500089p.PDF" },
   { id: "dodm-5000-101", name: "DoD Manual 5000.101", sub: "Operational and Live Fire Test and Evaluation of AI-Enabled and Autonomous Systems", type: "DoD policy", group: "force", status: "In force",
     date: "Effective Dec. 9, 2024.", stages: ["Issued", "In force"], now: 1,
     covers: "Operational testing of AI-enabled and autonomous systems, \"with a focus on supervised learning applications\" (§1.1.a(5)). It \"does not apply to reinforcement learning, generative AI, and other advanced types of AI\" (§1.1.b).", dss: null,
     dssNote: "Partly. It covers AI-enabled systems in testing, but excludes generative AI, the kind of model reportedly used in the Iran campaign.",
     req: "Operational testing evaluates \"operational effectiveness and suitability of human-machine teaming\" (§3.3.a(3)(h)) and \"the user's ability to recognize and react to unexpected DoD system behaviors\" (§3.3.a(3)(f)).", notreq: "A pass mark for the human-machine team, testing under the operator's real decision time, or any stated consequence for fielding if the team does poorly. It says it \"will be updated\" once test procedures for generative AI mature (§1.1.b).",
-    excerpt: "The user's ability to recognize and react to unexpected DoD system behaviors to prevent unintended system performance and mission outcomes. (§3.3.a(3)(f))", url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/5000101p.PDF" },
+    excerpt: "The user's ability to recognize and react to unexpected DoD system behaviors to prevent unintended system performance and mission outcomes. (§3.3.a(3)(f))", ex: ["Operational testing of a supervised-learning model that classifies radar tracks as aircraft or missiles.", "Testing of a generative AI chatbot that drafts targeting summaries, which the manual excludes for now."],
+    url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/5000101p.PDF" },
   { id: "nspm-11", name: "NSPM-11", sub: "Artificial Intelligence in the National Security Enterprise", type: "Executive policy", group: "force", status: "In force",
     date: "Signed June 5, 2026.", stages: ["Signed", "In force"], now: 1,
     covers: "National security uses of AI", dss: false,
     req: "Speeds AI adoption, rescinds the previous national security memorandum on AI (NSM-25), and orders an update to DoD Directive 3000.09 within 90 days.", notreq: "Operator performance standards.",
     excerpt: "Within 90 days of the date of this memorandum, the Secretary of War shall issue an update to DOD Directive 3000.09 on Autonomy in Weapon Systems", url: "https://www.govinfo.gov/content/pkg/DCPD-202600387/pdf/DCPD-202600387.pdf" },
   { id: "hr-8800", name: "House FY2027 NDAA, Sec. 1524", sub: "H.R. 8800 · Update of policy on autonomous and AI-enabled systems", type: "Bill", group: "pending", status: "Passed House",
-    date: "Passed the House July 22, 2026, 216–212 (Roll Call 278). The White House opposes the section, objecting to \"requirements for metrics and other constraints on the use of AI in Decision Support Systems.\" House and Senate leaders begin negotiating a final bill the week of Nov. 16.", stages: BILL, now: 3,
+    date: "Passed the House July 22, 2026, 216–212 (Roll Call 278). The White House opposes the section, objecting to \"requirements for metrics and other constraints on the use of AI in Decision Support Systems.\" House and Senate leaders began negotiating a final bill the week of Nov. 16.", stages: BILL, now: 3,
     covers: "Autonomous and semi-autonomous weapons (§1524(a)(1)) and AI-enabled decision-support systems (§1524(a)(2))", dss: true,
-    req: "Within one year, update DoD Directive 3000.09 and related policy. Required elements include \"realistic and combat-effective requirements for operator intervention, override mechanisms, and operational resilience\" (b)(3), and testing and training \"commensurate with mission risk and operational consequence, including training to promote calibrated reliance\" (b)(8).", notreq: "A performance threshold, a time condition, or a consequence for fielding. It also says ongoing operations need not be suspended (§1524(d)).",
-    excerpt: "artificial intelligence-enabled systems intended to support, recommend, or materially influence operational decisions associated with the employment of force, including systems used for operational planning, target development, weaponeering, or engagement recommendation (§1524(a)(2))", url: "https://www.govtrack.us/congress/bills/119/hr8800/text" },
+    req: "Within one year, update DoD Directive 3000.09 and related policy. Required elements include \"realistic and combat-effective requirements for operator intervention, override mechanisms, and operational resilience\" (b)(3), and testing and training \"commensurate with mission risk and operational consequence, including training to promote calibrated reliance\" (b)(8).", notreq: "A performance threshold, a time condition, or a consequence for fielding. It also says the Department need not suspend ongoing operations (§1524(d)).",
+    excerpt: "artificial intelligence-enabled systems intended to support, recommend, or materially influence operational decisions associated with the employment of force, including systems used for operational planning, target development, weaponeering, or engagement recommendation (§1524(a)(2))", ex: ["An autonomous interceptor, and software that recommends which buildings to strike.", "AI that schedules aircraft maintenance, because it does not influence decisions about using force."],
+    url: "https://www.govtrack.us/congress/bills/119/hr8800/text" },
   { id: "s-4784", name: "Senate FY2027 NDAA, Sec. 1647", sub: "S. 4784 · committee-reported · adds 10 U.S.C. §4577", type: "Bill", group: "pending", status: "Reported",
-    date: "Reported by the Senate Armed Services Committee. A cloture vote to begin debate failed July 14, 2026, 50–46. Leaders begin negotiating with the House the week of Nov. 16.", stages: BILL, now: 1,
+    date: "The Senate Armed Services Committee reported it, but a cloture vote to begin debate failed July 14, 2026, 50–46. Senate leaders began negotiating with the House the week of Nov. 16.", stages: BILL, now: 1,
     covers: "Lethal autonomous weapon systems, and \"artificial intelligence capabilities used in lethal targeting engagements that support the validation of a target, the decision to engage a target, the acquisition of a target during the weapons engagement process, and development of engagement parameters\" (§4577(j)(1)).", dss: true,
     dssNote: "for targeting. It would cover what Maven does in targeting, but probably not the system's growing non-targeting uses, like logistics, supply chain and budgeting data, because the section only reaches AI \"used in lethal targeting engagements.\"",
     req: "\"Ultimate human responsibility over the use of force\" (c)(1)(A)(i). Before fielding, a finding that interfaces and training \"have been demonstrated to allow\" appropriate human judgment (c)(2)(B)(i). \"Regular proficiency assessments in manual target identification, threat assessment, and engagement procedures\" (c)(1)(E)(i). DOT&E testing \"regardless of the acquisition pathway or test and evaluation oversight status\" (f)(1). An incident repository that includes \"human-machine interaction failures\" (h)(2)(D).", notreq: "A test of whether operators catch the AI's errors in the time they actually have. Its proficiency assessments cover manual skills for when automation fails, not reviewing AI recommendations. It also exempts operator-supervised systems that intercept \"time-critical or saturation attacks\" (d)(1).",
-    excerpt: "artificial intelligence capabilities used in lethal targeting engagements that support the validation of a target, the decision to engage a target, the acquisition of a target during the weapons engagement process, and development of engagement parameters for a designated target (§4577(j)(1)(B))", url: "https://www.govtrack.us/congress/bills/119/s4784/text" },
+    excerpt: "artificial intelligence capabilities used in lethal targeting engagements that support the validation of a target, the decision to engage a target, the acquisition of a target during the weapons engagement process, and development of engagement parameters for a designated target (§4577(j)(1)(B))", ex: ["Software that helps confirm a target or set the parameters for a strike.", "The same software when it manages supply chains or budgets."],
+    url: "https://www.govtrack.us/congress/bills/119/s4784/text" },
   { id: "s-4784-1653", name: "Senate FY2027 NDAA, Sec. 1653", sub: "S. 4784 · committee-reported · human oversight of use of force", type: "Bill", group: "pending", status: "Reported",
     date: "Part of the same Senate bill as Sec. 1647, so it shares its status: reported by committee, with House–Senate negotiations under way. DoD would have 180 days after enactment to issue regulations.", stages: BILL, now: 1,
     covers: "The use of force in general, plus added conditions for systems with autonomous or AI-enabled functions (§1653(a)(5)).", dss: null,
     dssNote: "Unclear. Its exercise requirement is written for systems with autonomous or AI-enabled functions, and it's untested whether that reaches standalone targeting software.",
-    req: "Use of force must stay \"subject to a clear, accountable, and identifiable human chain of command and control.\" New weapons \"shall not eliminate human responsibility for the use of force.\" Exercises, simulations and training must \"assess the risk of automation bias\" and test whether operators can \"appropriately question, override, or disengage the system outputs\" (§1653(a)(5)(C)).", notreq: "A passing standard set in advance, or a time condition. It assesses automation bias, which is the closest any bill comes to our test, but it doesn't say what happens if operators do poorly.",
-    excerpt: "assess the risk of automation bias … appropriately question, override, or disengage the system outputs (§1653(a)(5)(C))", url: "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/html/BILLS-119s4784rs.htm" },
+    req: "Use of force must stay \"subject to a clear, accountable, and identifiable human chain of command and control.\" New weapons \"shall not eliminate human responsibility for the use of force.\" Exercises, simulations, and training must \"assess the risk of automation bias\" and test whether operators can \"appropriately question, override, or disengage the system outputs\" (§1653(a)(5)(C)).", notreq: "A passing standard set in advance, or a time condition. It assesses automation bias, which is the closest any bill comes to our test, but it doesn't say what happens if operators do poorly.",
+    excerpt: "assess the risk of automation bias … appropriately question, override, or disengage the system outputs (§1653(a)(5)(C))", ex: ["Every use of force, with added exercise requirements for a drone that uses AI to recognize targets.", "Standalone targeting software, which may fall outside the exercise requirement because the section does not clearly reach it.", "Unclear"],
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119s4784rs/html/BILLS-119s4784rs.htm" },
   { id: "s-4707", name: "Responsible AI Defense Act of 2026", sub: "S. 4707 · Sen. Coons, with Sen. Reed", type: "Bill", group: "pending", status: "Introduced only",
-    date: "Introduced June 8, 2026, and referred to the Senate Armed Services Committee. Neither chamber has voted on it. Most of its text reappears in the Senate NDAA's Sec. 1647, which adds a clause covering AI targeting support.", stages: BILL, now: 0,
+    date: "Sen. Coons introduced it June 8, 2026, and the Senate sent it to the Armed Services Committee. Neither chamber has voted on it. Most of its text reappears in the Senate NDAA's Sec. 1647, which adds a clause covering AI targeting support.", stages: BILL, now: 0,
     covers: "Autonomous weapon systems and \"artificial intelligence capabilities.\" Exempts operator-supervised intercept systems and \"autonomous or semi-autonomous systems that are not weapon systems.\"", dss: null,
     dssNote: "Unclear on its own. The Senate NDAA version (Sec. 1647) adds language that clearly covers AI targeting support.",
-    req: "Before fielding, a finding that interfaces, doctrine, TTPs and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment,\" valid for three years. DOT&E testing applies \"regardless of the acquisition pathway or test and evaluation oversight status.\"", notreq: "A measured performance threshold or a time condition.",
-    excerpt: "regardless of the acquisition pathway or test and evaluation oversight status for an autonomous weapon system or artificial intelligence capability, the Director for Operational Test and Evaluation shall ensure", url: "https://www.congress.gov/bill/119th-congress/senate-bill/4707/text" },
+    req: "Before fielding, a finding that interfaces, doctrine, TTPs, and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment,\" valid for three years. DOT&E testing applies \"regardless of the acquisition pathway or test and evaluation oversight status.\"", notreq: "A measured performance threshold or a time condition.",
+    excerpt: "regardless of the acquisition pathway or test and evaluation oversight status for an autonomous weapon system or artificial intelligence capability, the Director for Operational Test and Evaluation shall ensure", ex: ["An autonomous weapon, or an AI capability built into one.", "A Patriot battery defending against a missile salvo, which falls under the exemption for operator-supervised intercept systems."],
+    url: "https://www.congress.gov/bill/119th-congress/senate-bill/4707/text" },
   { id: "s-4656", name: "Secure and Accountable Military AI Act of 2026", sub: "S. 4656 · Sen. Gillibrand", type: "Bill", group: "pending", status: "Introduced",
-    date: "Introduced June 2, 2026; referred to the Senate Armed Services Committee.", stages: BILL, now: 0,
+    date: "Sen. Gillibrand introduced it June 2, 2026, and the Senate sent it to the Armed Services Committee.", stages: BILL, now: 0,
     covers: "\"High-consequence\" military AI, including \"artificial intelligence used in support of lethal targeting decisions, including intelligence fusion or target recommendation for lethal operations\" (§3(a)(2)(B)).", dss: true,
-    req: "Approval by an Under Secretary-level official before operational deployment, after \"realistic developmental and operational testing and evaluation,\" logging and training (§3(b)–(c)), and an accountable decision-maker with \"authority and practical ability to pause, override, deactivate, or terminate\" (§4(c)(4)).", notreq: "A performance threshold or a time condition.",
-    excerpt: "artificial intelligence may support analysis, prioritization, recommendations, automation, and other decision-support functions, but may not substitute for accountable human judgment in decisions involving the use of force (§4(a))", url: "https://www.govinfo.gov/content/pkg/BILLS-119s4656is/html/BILLS-119s4656is.htm" },
+    req: "Approval by an Under Secretary-level official before operational deployment, after \"realistic developmental and operational testing and evaluation,\" logging, and training (§3(b)–(c)), and an accountable decision-maker with \"authority and practical ability to pause, override, deactivate, or terminate\" (§4(c)(4)).", notreq: "A performance threshold or a time condition.",
+    excerpt: "artificial intelligence may support analysis, prioritization, recommendations, automation, and other decision-support functions, but may not substitute for accountable human judgment in decisions involving the use of force (§4(a))", ex: ["Intelligence-fusion software that recommends targets for a lethal strike.", "AI that summarizes maintenance reports."],
+    url: "https://www.govinfo.gov/content/pkg/BILLS-119s4656is/html/BILLS-119s4656is.htm" },
   { id: "unga-80-23", name: "UN General Assembly Res. A/RES/80/23", sub: "Possible risks of the integration of AI into command, control and communications systems of nuclear weapons", type: "International", group: "soft", status: "Non-binding",
-    date: "Adopted Dec. 1, 2025, at the 52nd plenary meeting: 118 in favor, 9 against, 44 abstentions.", stages: ["Drafted", "Adopted"], now: 1,
-    covers: "AI in nuclear command, control and communications", dss: false,
-    req: "\"Demands\" that human control and oversight be maintained over nuclear command, control and communications systems, and urges nuclear-weapon states to publish policies that such systems \"will not autonomously initiate decisions on the use of nuclear weapons\" (paras. 1–2).", notreq: "Anything binding, or anything outside nuclear weapons.",
-    excerpt: "Demands that, pending the total elimination of nuclear weapons, human control and oversight is maintained over command, control and communications systems of nuclear weapons, including those that integrate artificial intelligence technology (para. 1)", url: "https://digitallibrary.un.org/record/4095461" },
+    date: "The General Assembly adopted it Dec. 1, 2025, by a vote of 118 in favor, 9 against, and 44 abstentions.", stages: ["Drafted", "Adopted"], now: 1,
+    covers: "AI in nuclear command, control, and communications", dss: false,
+    req: "\"Demands\" that states maintain human control and oversight over nuclear command, control, and communications systems, and urges nuclear-weapon states to publish policies that such systems \"will not autonomously initiate decisions on the use of nuclear weapons\" (paras. 1–2).", notreq: "Anything binding, or anything outside nuclear weapons.",
+    excerpt: "Demands that, pending the total elimination of nuclear weapons, human control and oversight is maintained over command, control and communications systems of nuclear weapons, including those that integrate artificial intelligence technology (para. 1)", ex: ["AI in a nuclear early-warning or launch-decision system.", "AI in conventional missile defense."],
+    url: "https://digitallibrary.un.org/record/4095461" },
   { id: "ccw-elements", name: "CCW \"elements\" text on autonomous weapons", sub: "Convention on Certain Conventional Weapons · draft, bracketed text", type: "International", group: "soft", status: "Under review",
-    date: "The expert group finished its work Sept. 5, 2026. Human Rights Watch reports the final text affirms that human control and judgment are required to comply with international law, but was \"significantly watered down.\" The Seventh Review Conference (Nov. 16–20, 2026) decides whether to open treaty negotiations. The excerpt below is the draft characterization in the Chair's summary of the first 2026 session (CCW/GGE.1/2026/WP.2, April 1, 2026).", stages: ["Expert talks", "Elements text", "Review Conference", "Binding instrument"], now: 2,
+    date: "The expert group finished its work Sept. 5, 2026. Human Rights Watch reports the final text affirms that states need human control and judgment to comply with international law, but was \"significantly watered down.\" The Seventh Review Conference (Nov. 16–20, 2026) decides whether to open treaty negotiations. The excerpt below is the draft characterization in the Chair's summary of the first 2026 session (CCW/GGE.1/2026/WP.2, April 1, 2026).", stages: ["Expert talks", "Elements text", "Review Conference", "Binding instrument"], now: 2,
     covers: "Lethal autonomous weapon systems", dss: null,
     req: "Nothing binding yet. 76 states support moving to negotiations, according to Human Rights Watch.", notreq: "Anything binding.",
     excerpt: "a lethal autonomous weapon system can be characterized as a functionally integrated combination of one or more weapons and technological components, that can identify, select, and engage a target, without intervention by a human operator in the execution of these tasks", url: "https://docs-library.unoda.org/Convention_on_Certain_Conventional_Weapons_-Group_of_Governmental_Experts_on_Lethal_Autonomous_Weapons_Systems_(2026)/CCW-GGE.1-2026-WP.2.pdf" }
@@ -1718,8 +1752,18 @@ const LAWS = [
     let t;
     btn.addEventListener('click', (e) => {
       e.stopPropagation();
-      const open = !li.classList.contains('is-open');
-      closeAll(li); li.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open));
+      const isOpen = li.classList.contains('is-open');
+      // With a mouse, the menu opens on hover, so a click goes to the first page of the section.
+      // On a touch screen, the first tap opens the menu and a second tap goes to the section.
+      if (btn.dataset.href && (canHover || isOpen)) {
+        closeAll();
+        if (location.hash === btn.dataset.href) route(); else location.hash = btn.dataset.href;
+        return;
+      }
+      closeAll(li); li.classList.toggle('is-open', !isOpen); btn.setAttribute('aria-expanded', String(!isOpen));
+    });
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') { e.preventDefault(); closeAll(li); li.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); const first = li.querySelector('.panel a'); if (first) first.focus(); }
     });
     if (canHover) {
       li.addEventListener('mouseenter', () => { clearTimeout(t); closeAll(li); li.classList.add('is-open'); btn.setAttribute('aria-expanded', 'true'); });
@@ -1885,16 +1929,24 @@ const LAWS = [
 
   /* ---------- Hero monitor clock ---------- */
   const heroClock = document.getElementById('heroClock');
-  const heroNote = document.getElementById('heroNote'), heroArtEl = document.getElementById('heroArt');
-  const heroIdle = heroNote.textContent;
+  const heroArtEl = document.getElementById('heroArt');
   if (!reduceMotion) {
     let s = 5, hold = 0;
     setInterval(() => {
-      if (hold > 0) { hold--; if (hold === 0) { s = 5; heroClock.textContent = '00:05'; heroClock.setAttribute('fill', '#EFEBE4'); heroArtEl.classList.remove('is-fired'); heroNote.textContent = heroIdle; heroNote.classList.remove('is-fired'); } return; }
+      if (hold > 0) { hold--; if (hold === 0) { s = 5; heroClock.textContent = '00:05'; heroClock.setAttribute('fill', '#EFEBE4'); heroArtEl.classList.remove('is-fired'); } return; }
       s -= 1; heroClock.textContent = '00:0' + Math.max(0, s); heroClock.setAttribute('fill', s <= 2 ? '#E8456B' : '#EFEBE4');
-      if (s <= 0) { heroClock.textContent = 'FIRED'; heroArtEl.classList.add('is-fired'); heroNote.classList.add('is-fired'); heroNote.textContent = 'The time ran out before anyone decided, so the system fired on its own. In automatic mode, the system treats no decision as approval.'; hold = 4; }
+      if (s <= 0) { heroClock.textContent = 'FIRED'; heroArtEl.classList.add('is-fired'); hold = 4; }
     }, 1000);
   }
+
+  /* ---------- Patriot video ---------- */
+  (function () {
+    const v = PATRIOT_VIDEO, box = document.getElementById('patriotVideo');
+    if (!box || !v.embed) return;
+    box.innerHTML = `<figure style="margin:0"><div class="pvideo__frame"><iframe src="${esc(v.embed)}" title="${esc(v.title || 'Video about the 2003 Patriot shootdowns')}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>
+      <figcaption>${esc(v.title)}${v.credit ? ' · ' + esc(v.credit) : ''}${v.link ? ` · <a class="textlink" href="${esc(v.link)}" target="_blank" rel="noopener">Watch at the source ↗</a>` : ''}</figcaption></figure>`;
+    box.hidden = false;
+  })();
 
   /* ---------- Quiz ---------- */
   const quiz = document.getElementById('quiz');
@@ -1937,7 +1989,6 @@ const LAWS = [
 
   const lawsEl = document.getElementById('laws');
   let filter = 'all';
-  const dssOnly = document.getElementById('dssOnly');
   function lawCard(l) {
     const stages = l.stages.map((s, i) => `<li class="${i < l.now ? 'done' : i === l.now ? 'now' : ''}">${esc(s)}</li>`).join('');
     return `<article class="law" id="law-${l.id}">
@@ -1949,9 +2000,9 @@ const LAWS = [
       <ol class="stages" aria-label="Stage: ${esc(l.stages[l.now])}">${stages}</ol>
       <div class="law__body">
         <div class="law__field"><span>Applies to</span><p>${esc(l.covers)}</p></div>${l.defines ? `<div class="law__field"><span>How it defines that</span><p>${esc(l.defines)}</p></div>` : ''}
-        <div class="law__field"><span>Reaches decision-support software?</span><p>${l.dss === true ? 'Yes' + (l.dssNote ? ', ' + esc(l.dssNote) : '') : l.dss === false ? 'No' : esc(l.dssNote || 'Not established')}</p></div>
         <div class="law__field"><span>Requires</span><p>${esc(l.req)}</p></div>
         <div class="law__field"><span>Doesn't require</span><p>${esc(l.notreq)}</p></div>
+        ${l.ex ? `<div class="law__field law__field--wide"><span>Concrete example</span><p><b>Covered:</b> ${esc(l.ex[0])}<br><b>${esc(l.ex[2] || 'Not covered')}:</b> ${esc(l.ex[1])}</p></div>` : ''}
         ${l.excerpt ? `<blockquote class="law__excerpt">“${esc(l.excerpt)}”</blockquote>` : ''}
       </div>
       <div class="law__foot">
@@ -1961,34 +2012,32 @@ const LAWS = [
     </article>`;
   }
   function renderLaws() {
-    const list = LAWS.filter(l => (filter === 'all' || l.group === filter) && (!dssOnly.checked || l.dss));
+    const list = LAWS.filter(l => filter === 'all' || l.group === filter);
     lawsEl.innerHTML = list.length ? list.map(lawCard).join('') : '<p class="law-empty">No authorities match these filters.</p>';
   }
   function setFilter(f) {
     filter = f;
-    document.querySelectorAll('.fbtn').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === f)));
-    if (f === 'all' && dssOnly.checked) dssOnly.checked = false;
+    document.querySelectorAll('.fbtn[data-filter]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.filter === f)));
     renderLaws();
   }
-  document.querySelectorAll('.fbtn').forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
-  dssOnly.addEventListener('change', renderLaws);
+  document.querySelectorAll('.fbtn[data-filter]').forEach(b => b.addEventListener('click', () => setFilter(b.dataset.filter)));
   renderLaws();
 
 
   /* ---------- Human-Control Profile ---------- */
   const DIMS = [
-    { key: 'time', name: 'Time budget', q: 'How much time is there, compared with the time a check needs?',
+    { key: 'time', name: 'Time budget', q: 'How much time is there, compared with the time a check needs?', nd: true, ndZero: true, ndBtn: 'Not set', ndLvl: 'Not specified', ndDesc: 'No one has said how much time the person will have.',
       levels: ['Far less time than a check needs; no way to pause', 'Less time than a check needs; can pause or hold', 'About the time a check needs', 'More time than a check needs; can escalate', 'Ample time; action can be reversed or aborted'] },
     { key: 'evidence', name: 'Evidence access', q: "Can the reviewer see the evidence, and what the system didn't check?",
       levels: ['Recommendation only', 'Plus a confidence score', 'Plus the underlying evidence', 'Plus data age and source', 'Plus conflicts flagged and a ledger of what the system did not check'] },
-    { key: 'team', name: 'Crew performance', q: 'Can crews catch wrong calls without rejecting right ones?', nd: true,
+    { key: 'team', name: 'Crew performance', q: 'Can crews catch wrong calls without rejecting right ones?', nd: true, ndBtn: 'Not shown', ndLvl: 'Not demonstrated', ndDesc: 'Nobody has shown a test of the human-machine team.',
       levels: ['', 'Tested; below threshold', 'Meets threshold in easy conditions only', 'Meets threshold at the real decision time', 'Meets threshold at real time with degraded data; retested after changes'] },
     { key: 'acct', name: 'Allocation & accountability', q: 'Who set the conditions, and is it recorded?',
-      levels: ['No record of who set the conditions', 'Only the operator is identified', 'Some upstream choices documented', 'Named officials for mode, time budget and staffing', 'Plus logs that reconstruct the screen, and retest triggers'] }
+      levels: ['No record of who set the conditions', 'Records name only the operator', 'Some upstream choices documented', 'Named officials for mode, time budget, and staffing', 'Plus logs that reconstruct the screen, and retest triggers'] }
   ];
   const PRESETS = [
     { id: 'patriot', name: 'Patriot 2003', v: { time: 1, evidence: 1, team: -1, acct: 1 }, note: 'The system could run in automatic mode, and the Army trained its crews to trust the software.' },
-    { id: 'diu', name: 'DIU solicitation (as written)', v: { time: 0, evidence: 3, team: -1, acct: 1 }, note: 'The solicitation asks for confidence scores and data sources, wants answers in five seconds at most and ideally two, and lets the output go straight to other machines.' },
+    { id: 'diu', name: 'DIU solicitation (as written)', v: { time: -1, evidence: 3, team: -1, acct: 1 }, note: 'The solicitation asks for confidence scores and data sources and wants the software to answer in five seconds at most, and ideally two. It does not say how much time a person will have to review the answer, and it lets the output go straight to other machines.' },
     { id: 'cert', name: 'Certified under our proposal', v: { time: 3, evidence: 4, team: 4, acct: 4 }, note: 'Our proposal would require a system to reach this profile before the Department fields it.' }
   ];
   const CHECKS = [
@@ -1998,7 +2047,7 @@ const LAWS = [
     ['A verification ledger', v => v.evidence === 4],
     ['Met a preset benchmark at the real decision time', v => v.team >= 3],
     ['Logs that reconstruct what the reviewer saw', v => v.acct === 4],
-    ['Retesting after model, data or interface changes', v => v.team === 4]
+    ['Retesting after model, data, or interface changes', v => v.team === 4]
   ];
   const LIVES = [
     ['Time budget', [5, 6, 7]], ['Evidence access', [5, 6]], ['Crew performance', [6]], ['Accountability', [1, 2, 3, 4, 5]]
@@ -2008,9 +2057,9 @@ const LAWS = [
   const profControls = document.getElementById('profControls');
   profPresets.innerHTML = PRESETS.map(p => `<button class="fbtn" type="button" data-preset="${p.id}" aria-pressed="false">${esc(p.name)}</button>`).join('');
   profControls.innerHTML = DIMS.map((d, i) => {
-    const opts = d.nd ? [-1, 1, 2, 3, 4] : [0, 1, 2, 3, 4];
+    const opts = d.nd ? (d.ndZero ? [-1, 0, 1, 2, 3, 4] : [-1, 1, 2, 3, 4]) : [0, 1, 2, 3, 4];
     return `<fieldset class="dim"><legend>${esc(d.name)}</legend><p>${esc(d.q)}</p>
-      <div class="seg" role="group" aria-label="${esc(d.name)} level">${opts.map(o => `<button type="button" class="${o === -1 ? 'nd' : ''}" data-dim="${d.key}" data-val="${o}" aria-pressed="false">${o === -1 ? 'Not shown' : o}</button>`).join('')}</div></fieldset>`;
+      <div class="seg" role="group" aria-label="${esc(d.name)} level">${opts.map(o => `<button type="button" class="${o === -1 ? 'nd' : ''}" data-dim="${d.key}" data-val="${o}" aria-pressed="false">${o === -1 ? esc(d.ndBtn) : o}</button>`).join('')}</div></fieldset>`;
   }).join('');
   function renderProfile() {
     const v = prof.v;
@@ -2023,7 +2072,7 @@ const LAWS = [
       const lv = v[d.key], nd = lv === -1;
       const cells = Array.from({ length: 5 }, (_, i) => `<i class="${!nd && i <= lv ? 'on' : ''}"></i>`).join('');
       return `<div class="m4${nd ? ' is-nd' : ''}"><div class="m4__name">${esc(d.name)}</div><div class="m4__cells" aria-hidden="true">${cells}</div>
-        <div class="m4__lvl">${nd ? 'Not demonstrated' : lv + '<span style="font-size:14px;color:var(--faint)"> / 4</span>'}</div><div class="m4__desc">${nd ? 'Nobody has shown a test of the human-machine team.' : esc(d.levels[lv])}</div></div>`;
+        <div class="m4__lvl">${nd ? esc(d.ndLvl) : lv + '<span style="font-size:14px;color:var(--faint)"> / 4</span>'}</div><div class="m4__desc">${nd ? esc(d.ndDesc) : esc(d.levels[lv])}</div></div>`;
     }).join('');
     document.getElementById('profChecks').innerHTML = CHECKS.map(([t, f]) => `<tr><td class="${f(v) ? 'chk-pass' : 'chk-fail'}">${esc(t)}</td></tr>`).join('');
     const warn = document.getElementById('profWarn');
@@ -2046,7 +2095,7 @@ const LAWS = [
   /* ---------- US map ---------- */
   const MARKERS = [
     { id: 'dc', n: 1, xy: [827.5, 267.7], lbl: 'Washington, D.C., area', lx: 'start', tags: ['policy'],
-      title: 'Washington, D.C., area', where: 'Arlington and Springfield, Va. · Washington, D.C.', decided: 'The rules, the test standards and the law',
+      title: 'Washington, D.C., area', where: 'Arlington and Springfield, Va. · Washington, D.C.', decided: 'The rules, the test standards, and the law',
       items: [
         ['The Pentagon', 'DoD writes its rules for autonomous weapons here, including Directive 3000.09, and its testing office, DOT&E, oversees the tests that systems undergo before fielding.'],
         ['Congress', 'Lawmakers are negotiating the FY2027 defense bill, which includes new sections on autonomous weapons and AI targeting support.'],
@@ -2107,7 +2156,7 @@ const LAWS = [
   const crowd = { db: null, uid: null, run: {}, stats: null };
   (async () => {
     try {
-      if (!window.claude || typeof window.claude.use !== 'function') { const sb = document.getElementById('statsBody'); if (sb) sb.innerHTML = '<p class="note">This copy of the site does not save plays. The class results are collected on the version of the site we use in class.</p>'; return; }
+      if (!window.claude || typeof window.claude.use !== 'function') { const sb = document.getElementById('statsBody'); if (sb) sb.innerHTML = '<p class="note">This copy of the site does not save plays. We collect the class results on the version of the site we use in class.</p>'; return; }
       const [db, user] = await Promise.all([window.claude.use('db'), window.claude.use('user')]);
       if (!db) return;
       crowd.db = db;
@@ -2168,7 +2217,7 @@ const LAWS = [
       const diff = r3.good / r3.n - r4.good / r4.n;
       const [lo3] = wilson(r3.good, r3.n), [, hi4] = wilson(r4.good, r4.n);
       const sep = lo3 > hi4;
-      verdict = `<p class="st__verdict">With 30 seconds, ${pctf(r3.good / r3.n)} of players caught the error. With 6 seconds, ${pctf(r4.good / r4.n)} did, ${diff >= 0 ? 'a drop of ' + Math.round(diff * 100) + ' percentage points' : 'a rise of ' + Math.round(-diff * 100) + ' percentage points'}. ${sep ? 'The two intervals do not overlap, so the group gives clear evidence that less time lowered the catch rate.' : 'The two intervals overlap, so this group is still too small to show a clear difference.'}</p>`;
+      verdict = `<p class="st__verdict">With 30 seconds, ${pctf(r3.good / r3.n)} of players caught the error. With 6 seconds, ${pctf(r4.good / r4.n)} did, ${diff >= 0 ? 'a drop of ' + Math.round(diff * 100) + ' percentage points' : 'a rise of ' + Math.round(-diff * 100) + ' percentage points'}. ${sep ? 'The two intervals do not overlap, so the catch rate clearly dropped in the six-second round.' : 'The two intervals overlap, so this group is still too small to show a clear difference.'}</p>`;
     }
     // benchmark check from the proposal: catch at least 9 in 10 errors, with 95% confidence
     let bench = '';
@@ -2186,11 +2235,11 @@ const LAWS = [
     }).join('');
     el.innerHTML = `
       <p class="st__n"><b>${n}</b> ${n === 1 ? 'person has' : 'people have'} played so far.</p>
-      <div class="st__cmp"><h3>Same mistake, less time</h3>${line(r3, 'Round 3 · 30 seconds')}${line(r4, 'Round 4 · 6 seconds')}${verdict}</div>
+      <div class="st__cmp"><h3>Similar mistake, less time</h3>${line(r3, 'Round 3 · 30 seconds')}${line(r4, 'Round 4 · 6 seconds')}${verdict}</div>
       ${bench}
       <div class="st__two">
-        <div><h3>Errors caught</h3><p class="st__big">${hitN ? pctf(hitK / hitN) : '—'}</p><p>of the system’s wrong calls were stopped (${hitK} of ${hitN}, rounds 3–5).</p></div>
-        <div><h3>Correct calls accepted</h3><p class="st__big">${accN ? pctf(accK / accN) : '—'}</p><p>of the system’s right calls were approved (${accK} of ${accN}, rounds 1–2).</p></div>
+        <div><h3>Errors caught</h3><p class="st__big">${hitN ? pctf(hitK / hitN) : '—'}</p><p>Players stopped this share of the system’s wrong calls (${hitK} of ${hitN}, rounds 3–5).</p></div>
+        <div><h3>Correct calls accepted</h3><p class="st__big">${accN ? pctf(accK / accN) : '—'}</p><p>Players approved this share of the system’s right calls (${accK} of ${accN}, rounds 1–2).</p></div>
       </div>
       <div class="table-wrap"><table class="st__t">
         <thead><tr><th>Round</th><th>Time</th><th>System was</th><th>Players</th><th>Right call</th><th>95% interval</th><th>Let it act</th><th>Median time used</th></tr></thead>
@@ -2308,7 +2357,7 @@ const LAWS = [
         <p><b>How you score:</b> you score well when you catch the system&rsquo;s mistakes and accept its correct recommendations.</p>
         <div class="cw__next" style="margin-top:0"><button class="btn btn--red" type="button" data-act="start">Got it · start round 1</button><span class="hint">or press Space</span></div>
       </div>
-      <p class="hint" style="margin-top:14px">Every scenario is made up. The site saves your choices anonymously, with no name attached, so you can compare your results with other players.</p></div>`;
+      <p class="hint" style="margin-top:14px">Every scenario is hypothetical. The site saves your choices anonymously, with no name attached, so you can compare your results with other players.</p></div>`;
   }
   function renderRound() {
     const r = ROUNDS[state.i], canEsc = r.seconds >= 10;
@@ -2390,7 +2439,7 @@ const LAWS = [
         <p class="truth" style="margin-bottom:0">Good human control requires both skills.</p>
         <p class="hint" style="margin-top:10px">This exercise works like the test we propose: it plants mistakes, limits your time, and scores both kinds of error. No current rule requires a real crew to pass a test like it. <a class="textlink" href="#results">See everyone’s results →</a></p>${crowdBarsHTML()}${classBarsHTML()}
       </div><div class="closing">
-        <p class="dim">You approved or held every action in this exercise.</p><p>Other people set your time limit, chose what your screen showed, and picked the operating mode.</p><p class="dim">The next section shows where those decisions happen.</p>
+        <p class="dim">Each round in this exercise put a decision in front of you.</p><p>Other people set your time limit, chose what your screen showed, and picked the operating mode.</p><p class="dim">The next section shows where those decisions happen.</p>
         <div class="cw__next" style="margin-top:24px"><a class="btn btn--red" href="#pipeline">See the earlier decisions ↓</a><button class="btn" type="button" data-act="restart">Play again</button></div>
       </div></div></div>`;
   }
