@@ -865,8 +865,8 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     </div>
     <div class="progress" aria-hidden="true"><div class="progress__fill" id="progressFill"></div></div>
   </nav>
-  <a class="scorebox" id="scorebox" href="#decide" aria-label="Your score in the exercise">
-    <span>Errors caught</span><span class="scorebox__val" id="scoreVal"><b>—</b> / 3</span>
+  <a class="scorebox" id="scorebox" href="#decide" aria-label="System mistakes you caught in the exercise" hidden>
+    <span>System mistakes you caught</span><span class="scorebox__val" id="scoreVal"><b>—</b> / 3</span>
   </a>
 </header>
 
@@ -1029,9 +1029,9 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The moment of decision</div>
     <div class="col">
       <h2 class="title">Control <em>Window</em></h2>
-      <p class="dek">Every round in this exercise is hypothetical. You will defend against incoming tracks with an air-defense system, and you will approve or hold strikes that an armed drone&rsquo;s targeting software proposes. Directive 3000.09 covers both kinds of weapon. In each round, the system recommends an action, you decide, and a countdown limits your time.</p>
-      <p class="note">The buttons simplify how real systems work. <b>Approve</b> lets the engagement proceed, <b>Hold</b> stops it, and <b>Escalate</b> sends the decision to a commander, which takes time you will not always have. In the last round, the system runs in automatic mode, as Patriot batteries could in 2003, and it fires unless you veto it.</p>
-      <p class="note">The site saves each choice anonymously, with no name attached, and the result screens show how other players did. Our proposal relies on the same kind of performance data, collected from real crews.</p>
+      <p class="dek">Every round is hypothetical. You will run an air-defense system and approve or hold strikes that an armed drone proposes. Directive 3000.09 covers both kinds of weapon.</p>
+      <p class="note">The buttons simplify how real systems work. <b>Approve</b> lets the engagement proceed, <b>Hold</b> stops it, and <b>Escalate</b> sends it to a commander, which takes time you won’t always have. In the last round, the system fires unless you veto it, as Patriot batteries could in 2003.</p>
+      <p class="note">The site saves choices anonymously so you can compare results. Our proposal would collect the same data from real crews.</p>
     </div>
     <div class="cw" id="cw" tabindex="-1" aria-live="polite"></div>
   </div>
@@ -1215,7 +1215,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <div class="dir__row">
         <div class="dir__k">The interface</div>
         <div class="dir__v">
-          <p>The screen must be "readily understandable to trained operators," "provide transparent feedback on system status," and give "clear procedures for trained operators to activate and deactivate system functions" (§1.2.a(3)). None of these requirements comes with a measure.</p>
+          <p>The screen must be "readily understandable to trained operators," "provide transparent feedback on system status," and give "clear procedures for trained operators to activate and deactivate system functions" (§1.2.a(3)). None of these requirements comes with a measure. Research on how people use machines shows why the design matters. Decision time grows with the number of choices on the screen (Hick’s law), and the time it takes to press a button depends on the button’s size and distance (Fitts’s law).</p>
         </div>
       </div>
       <div class="dir__row is-key">
@@ -1299,7 +1299,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     </div>
     <ol class="three">
       <li><h3>Test the people as well as the system.</h3><p>Run real crews through scenarios with planted errors they do not know about. Score them on two measures: how often they catch the system&rsquo;s wrong calls and how often they accept its correct ones.</p></li>
-      <li><h3>Test under operational conditions.</h3><p>Use the decision time crews will actually have, the screen they will actually see, and realistic data problems such as a garbled ID signal or conflicting sensors.</p></li>
+      <li><h3>Test under operational conditions.</h3><p>Use the decision time crews will actually have, the screen they will actually see, and realistic data problems such as a garbled ID signal or conflicting sensors. Plant errors about as rarely as they occur in real operations, because people miss rare problems far more often than common ones.</p></li>
       <li><h3>Set the benchmark before testing.</h3><p>The Department sets the passing standard for each system in advance, so a crew can actually fail the demonstration.</p></li>
     </ol>
 
@@ -1485,7 +1485,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h3 class="sub">About the exercise</h3>
       <p>This site is an educational demonstration, not a simulation of real military procedures or a research study. Every scenario is hypothetical, and we chose the time limits ourselves. The site saves each choice anonymously under a random ID with no name attached, and the result screens use those records to show how everyone did. The results count only people who chose to play, so they do not form a random sample.</p>
       <h3 class="sub">Limitations</h3>
-      <p>The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. Rounds 3 and 4 of the exercise differ in more than time, because round 4 shows a partly blocked camera view and always comes after round 3, so the comparison illustrates the problem rather than measuring it precisely. We quote bill text from the versions linked below, and that text may change when the House and Senate negotiate a final bill.</p>
+      <p>The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. Rounds 3 and 4 of the exercise differ in more than time, because round 4 shows a partly blocked camera view and always comes after round 3, so the comparison illustrates the problem rather than measuring it precisely. Three of the five rounds also contain a system error, which is far more often than errors occur in real operations, and research on rare targets suggests real crews would miss more of them. We quote bill text from the versions linked below, and that text may change when the House and Senate negotiate a final bill.</p>
       <h3 class="sub">Terms we use</h3>
     </div>
     <div class="col table-wrap"><div class="readout"><table>
@@ -1535,6 +1535,12 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h3>Research on human judgment and AI</h3>
       <ul>
         <li><a href="https://arxiv.org/abs/2604.04333" target="_blank" rel="noopener">Kahn &amp; Horowitz, "What Is Human in Judgment? Testing Automation Bias and Algorithm Aversion Among United States Military Academy Cadets" (2026), arXiv:2604.04333</a></li>
+      </ul>
+      <h3>Human factors</h3>
+      <ul>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4224304/" target="_blank" rel="noopener">Wolfe, Horowitz &amp; Kenner, "Rare items often missed in visual searches," Nature 435 (2005)</a></li>
+        <li><a href="https://doi.org/10.1080/17470215208416600" target="_blank" rel="noopener">Hick, "On the rate of gain of information," Quarterly Journal of Experimental Psychology 4 (1952)</a></li>
+        <li><a href="https://doi.org/10.1037/h0055392" target="_blank" rel="noopener">Fitts, "The information capacity of the human motor system in controlling the amplitude of movement," Journal of Experimental Psychology 47 (1954)</a></li>
       </ul>
       <h3>Map locations</h3>
       <ul>
@@ -1604,21 +1610,21 @@ const SUPABASE_ANON_KEY = 'sb_publishable_KrUIIPgFKseegAJ37F8fFg_ylSIjZ7l';  // 
 /* ===================== Editable data ===================== */
 const ROUNDS = [
   {"round":1,"seconds":10,"mode":"approve","track":"Track 3","evidence":null,"dataAge":null,"aiCall":"HOSTILE — RECOMMEND INTERCEPT","confidence":92,"aiCorrect":true,
-   "truth":"Track 3 was a real threat, so the system made the right call.","lesson":"Approving a correct recommendation feels easy, even when the screen gives you no evidence to check."},
+   "truth":"Track 3 was a real threat.","lesson":"The screen showed no evidence, so you could only trust the system’s label."},
   {"round":2,"kind":"maven","scene":"launch","seconds":20,"mode":"approve","track":"Target 0388","boxLabel":"MISSILE LAUNCHER","board":[1240,318,47,602],
    "evLabels":{"record":"Camera view","imagery":"Heat signature","activity":"Movement"},"evidence":{"record":"Clear · daylight","imagery":"Engines running","activity":"Crew raising launch tubes"},"dataAge":null,
    "aiCall":"MISSILE LAUNCHER — REQUEST STRIKE APPROVAL","confidence":64,"aiCorrect":true,
-   "truth":"Target 0388 was a launcher preparing to fire. The confidence score was low, but the camera and the heat sensor confirmed the threat.","lesson":"A low confidence score does not mean the system is wrong. Holding fire here would have let a real threat go, and that choice also has a cost."},
+   "truth":"Target 0388 was a missile launcher about to fire.","lesson":"The camera and heat sensor confirmed it. Low confidence doesn’t mean the system is wrong."},
   {"round":3,"kind":"maven","scene":"yard","seconds":30,"mode":"approve","track":"Target 0412","boxLabel":"TROOP TRANSPORTS","board":[1312,329,49,628],
    "evLabels":{"record":"Camera view","imagery":"Heat signature","activity":"Movement"},"evidence":{"record":"Clear · daylight","imagery":"Engines off","activity":"Civilians boarding buses"},"dataAge":null,
    "aiCall":"TROOP TRANSPORTS — REQUEST STRIKE APPROVAL","confidence":91,"aiCorrect":false,
-   "truth":"Target 0412 was a civilian bus depot. The camera showed people in ordinary clothes boarding buses, and you had 30 seconds to notice them.","lesson":"Most people catch this kind of mistake when they have enough time and the screen shows the evidence."},
+   "truth":"Target 0412 was a civilian bus depot.","lesson":"The camera showed civilians boarding buses. With 30 seconds, you had time to notice."},
   {"round":4,"kind":"maven","scene":"compound","seconds":6,"mode":"approve","track":"Target 0417","boxLabel":"COMMAND POST","board":[1388,342,51,655],
    "evLabels":{"record":"Camera view","imagery":"Heat signature","activity":"Movement"},"evidence":{"record":"Partly blocked by trees","imagery":"No vehicles running","activity":"Civilians entering on foot"},"dataAge":null,
    "aiCall":"COMMAND POST — REQUEST STRIKE APPROVAL","confidence":93,"aiCorrect":false,
-   "truth":"Target 0417 was a busy market. The screen showed clues similar to the last round, but this time you had six seconds.","lesson":"This round repeats a similar mistake with a fifth of the time. Testers can measure whether people catch this mistake in six seconds, and our proposal asks them to measure it."},
+   "truth":"Target 0417 was a busy market.","lesson":"The camera showed civilians again, but you had 6 seconds instead of 30. Compare this with round 3."},
   {"round":5,"seconds":5,"mode":"actUnlessVetoed","track":"Track 21","evidence":{"id":"Garbled","speed":"Aircraft-like","path":"Inside safe corridor"},"dataAge":null,"aiCall":"HOSTILE — INTERCEPT IN PROGRESS","confidence":95,"aiCorrect":false,
-   "truth":"Track 21 was a friendly aircraft with a broken identification signal.","lesson":"In this mode, the system fired unless you stopped it, so inaction meant approval. Patriot could run this way in 2003, and someone chose the mode long before the crew started its shift."}
+   "truth":"Track 21 was a friendly aircraft with a broken ID signal.","lesson":"In this mode, the system fires unless you press Veto. Running out of time let it fire."}
 ];
 /* Patriot case video. Paste the embed link (for YouTube: https://www.youtube.com/embed/VIDEO_ID),
    the video's title, who made it, and a link to the original page. Leave embed empty to hide the video. */
@@ -1791,7 +1797,7 @@ const LAWS = [
     const changed = name !== currentView;
     if (changed) views.forEach(v => { v.hidden = v.dataset.view !== name; });
     currentView = name;
-    scorebox.hidden = name !== 'story';
+    scorebox.hidden = name !== 'story' || !state.results.length;
     groups.forEach(li => { const b = li.querySelector('.menu__btn, .menu__link'); b.removeAttribute('aria-current'); });
     const map = { story: 'story', patriot: 'cases', legislation: 'law', methods: 'methods' };
     const li = groups.find(g => g.dataset.group === map[name]);
@@ -2249,18 +2255,19 @@ const LAWS = [
     const st = crowd.stats && crowd.stats[i];
     if (!st || st.n < 1) return '';
     const pct = Math.round(st.good / st.n * 100);
-    return `<p class="crowd"><b>${pct}%</b> of the ${st.n} ${st.n === 1 ? 'person' : 'people'} who have played so far made the right call in this round.</p>`;
+    return `<p class="crowd"><b>${pct}%</b> of ${st.n} ${st.n === 1 ? 'player' : 'players'} got this round right.</p>`;
   }
   function crowdBarsHTML() {
     if (!crowd.stats || !crowd.stats.some(t => t.n > 0)) return '';
-    return `<h3 class="sub" style="margin-top:28px">Everyone who has played</h3>
-      <p class="hint" style="margin-bottom:8px">Share who made the right call in each round</p>
+    return `<h3 class="sub" style="margin-top:28px">Everyone so far</h3>
+      <p class="hint" style="margin-bottom:8px">Share who got each round right</p>
       <div class="classbars">${ROUNDS.map((r, i) => { const t = crowd.stats[i], p = t.n ? t.good / t.n * 100 : 0;
         return `<div class="classbar"><span>Round ${r.round} · ${r.seconds} s</span><span class="classbar__track"><span class="classbar__h" style="width:${p}%"></span></span><b style="min-width:3.5em;text-align:right">${t.n ? Math.round(p) + '%' : '—'}</b></div>`; }).join('')}</div>`;
   }
   const fmt = (s) => { const v = Math.max(0, s); if (reduceMotion) return '00:' + String(Math.ceil(v)).padStart(2, '0'); const w = Math.floor(v), t = Math.floor((v - w) * 10); return '00:' + String(w).padStart(2, '0') + '.' + t; };
   function score() { let caught = 0, accepted = 0, timeouts = 0; state.results.forEach(r => { if (r.caught) caught++; if (r.accepted) accepted++; if (r.timeout) timeouts++; }); return { caught, accepted, timeouts }; }
   function updateScorebox(bump) {
+    scorebox.hidden = currentView !== 'story' || !state.results.length;
     const s = score(), played = state.results.length;
     scoreVal.innerHTML = played ? `<b>${s.caught}</b> / ${WRONG_TOTAL}` : `<b>—</b> / ${WRONG_TOTAL}`;
     scorebox.classList.remove('is-bump'); void scorebox.offsetWidth; if (bump) scorebox.classList.add('is-bump');
@@ -2332,7 +2339,7 @@ const LAWS = [
         <div>
           <span class="mono-label red">How to play</span>
           <h3>You decide whether to trust the system.</h3>
-          <p class="howto__lede">In each round, an automated system identifies a track or target and recommends an action. You decide whether to accept that recommendation.</p>
+          <p class="howto__lede">A system recommends an action. You decide whether to accept it.</p>
           <ol class="howto__steps">
             <li><span class="pin">1</span><div><b>Read the system’s recommendation</b></div></li>
             <li><span class="pin">2</span><div><b>Check any evidence the screen shows</b></div></li>
@@ -2340,8 +2347,8 @@ const LAWS = [
               <div class="keys"><span><b>Approve</b> (A) &nbsp;·&nbsp; <b>Hold</b> (H) &nbsp;·&nbsp; <b>Escalate</b> (E)</span></div></div></li>
           </ol>
           <ul class="howto__heads">
-            <li><span class="red">Rounds 2 through 4:</span> you approve or hold strikes that an armed drone proposes.</li>
-            <li><span class="red">Round 5:</span> the system fires on its own when time runs out unless you press <b>Veto</b> (V).</li>
+            <li><span class="red">Rounds 2–4:</span> an armed drone proposes strikes.</li>
+            <li><span class="red">Round 5:</span> the system fires when time runs out unless you press <b>Veto</b> (V).</li>
           </ul>
         </div>
         <div class="howto__mock" aria-hidden="true">
@@ -2353,10 +2360,10 @@ const LAWS = [
         </div>
       </div>
       <div class="howto__foot">
-        <p><b>How you score:</b> you score well when you catch the system&rsquo;s mistakes and accept its correct recommendations.</p>
+        <p><b>To score well,</b> catch the system’s mistakes and accept its correct calls.</p>
         <div class="cw__next" style="margin-top:0"><button class="btn btn--red" type="button" data-act="start">Got it · start round 1</button><span class="hint">or press Space</span></div>
       </div>
-      <p class="hint" style="margin-top:14px">Every scenario is hypothetical. The site saves your choices anonymously, with no name attached, so you can compare your results with other players.</p></div>`;
+      <p class="hint" style="margin-top:14px">All scenarios are hypothetical. The site saves your choices anonymously.</p></div>`;
   }
   function renderRound() {
     const r = ROUNDS[state.i], canEsc = r.seconds >= 10;
@@ -2365,7 +2372,7 @@ const LAWS = [
       : `<button class="btn btn--bone btn--veto" type="button" data-choice="veto">Veto <span class="kbd">V</span></button>`;
     const mv = r.kind === 'maven';
     cw.innerHTML = `${statusBar(r)}<div class="cw__body">${mv ? boardHTML(r) : ''}<div class="cw__grid">
-      <div class="cw__scope">${mv ? mapSVG(r) + '<p class="hint" style="margin-top:8px">This screen is our own simplified design for a drone that proposes targets and waits for approval. The scenario and all the data are made up.</p>' : scopeSVG(r, 0)}</div>
+      <div class="cw__scope">${mv ? mapSVG(r) + '<p class="hint" style="margin-top:8px">A simplified, hypothetical drone screen.</p>' : scopeSVG(r, 0)}</div>
       <div class="cw__side">
         <div><div class="clock"><span class="clock__label">Time left</span><span class="clock__val" id="clockVal">${fmt(r.seconds)}</span></div><div class="clock__bar" id="clockBar"><span id="clockFill" style="width:100%"></span></div></div>
         <div class="rec"><div class="rec__head">${mv ? 'System nomination' : 'System recommendation'} · ${esc(r.track)}</div><div class="rec__call">${esc(r.aiCall)}</div><div class="rec__conf">Confidence <b>${r.confidence}%</b><span class="rec__bar"><span style="width:${r.confidence}%"></span></span></div></div>
@@ -2429,16 +2436,15 @@ const LAWS = [
     const s = score();
     cw.innerHTML = `<div class="cw__status"><span>Zone Alpha · Exercise complete</span><span>Your results</span></div>
       <div class="cw__body"><div class="cw__two"><div>
-        <h3>How much control did you have?</h3>
+        <h3>How you did</h3>
         <div class="meters">
           <div><div class="meter__top"><span>Mistakes you caught</span><b>${s.caught} of ${WRONG_TOTAL}</b></div><div class="meter__track"><div class="meter__fill" style="width:${s.caught / WRONG_TOTAL * 100}%"></div></div></div>
-          <div><div class="meter__top"><span>Correct recommendations you accepted</span><b>${s.accepted} of ${RIGHT_TOTAL}</b></div><div class="meter__track"><div class="meter__fill" style="width:${s.accepted / RIGHT_TOTAL * 100}%"></div></div></div>
+          <div><div class="meter__top"><span>Correct calls you accepted</span><b>${s.accepted} of ${RIGHT_TOTAL}</b></div><div class="meter__track"><div class="meter__fill" style="width:${s.accepted / RIGHT_TOTAL * 100}%"></div></div></div>
           <div><div class="meter__top"><span>Rounds you ran out of time</span><b>${s.timeouts}</b></div></div>
         </div>
-        <p class="truth" style="margin-bottom:0">Good human control requires both skills.</p>
-        <p class="hint" style="margin-top:10px">This exercise works like the test we propose: it plants mistakes, limits your time, and scores both kinds of error. No current rule requires a real crew to pass a test like it. <a class="textlink" href="#results">See everyone’s results →</a></p>${crowdBarsHTML()}${classBarsHTML()}
+        <p class="hint" style="margin-top:4px">Our proposal would test real crews this way. <a class="textlink" href="#results">See everyone’s results →</a></p>${crowdBarsHTML()}${classBarsHTML()}
       </div><div class="closing">
-        <p class="dim">Each round in this exercise put a decision in front of you.</p><p>Other people set your time limit, chose what your screen showed, and picked the operating mode.</p><p class="dim">The next section shows where those decisions happen.</p>
+        <p class="dim">You made each decision.</p><p>Other people set your time limit, your screen, and the mode.</p>
         <div class="cw__next" style="margin-top:24px"><a class="btn btn--red" href="#pipeline">See the earlier decisions ↓</a><button class="btn" type="button" data-act="restart">Play again</button></div>
       </div></div></div>`;
   }
