@@ -1017,7 +1017,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="col hero__lede">
       <p class="hero__clocknote" id="heroNote">The monitor above shows a hypothetical example. The system has already processed the data, and the operator has only a few seconds to respond before the system acts on its own.</p>
       <p>DoD Directive 3000.09, the U.S. policy on autonomous weapons, requires these systems to let commanders and operators exercise "appropriate levels of human judgment over the use of force." The directive does not say what level is appropriate, and it sets no benchmark for measuring that judgment.</p>
-      <p>Faster systems make this question more pressing. In September 2026, the Pentagon's Defense Innovation Unit asked companies for software that turns space and missile sensor data into threat assessments in five seconds at most, and ideally in two. That limit applies to the software, but the solicitation does not say how much time the person reviewing the assessment will have, and no current rule requires anyone to test whether that time is enough.</p>
+      <p>Faster systems make this question more pressing. In September 2026, the Pentagon's Defense Innovation Unit asked companies for software that turns space and missile sensor data into threat assessments in five seconds at most, and ideally in two. That limit applies to the software, but the solicitation does not say how much time the person reviewing the assessment will have. Existing DoD policy does not explicitly require operators to meet a defined performance benchmark for detecting system errors within the available decision time.</p>
       <p>See for yourself whether you can catch the system’s mistakes in the time it gives you.</p>
       <p><a class="btn btn--red" href="#decide">Start the exercise ↓</a></p>
     </div>
@@ -1042,12 +1042,12 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">What everyone did</div>
     <div class="col">
       <h2 class="title">The results, <em>so far</em></h2>
-      <p class="dek">Every play of the exercise adds to these numbers. Rounds 3 and 4 show a similar mistake with similar clues, so comparing them suggests what less time does to human judgment.</p>
+      <p class="dek">The results summarize recorded responses to our exercise. Rounds 3 and 4 present similar system errors under different decision conditions. Comparing them illustrates the challenges of time-constrained human judgment but does not isolate the effect of time pressure.</p>
     </div>
     <div class="st" id="statsBody" aria-live="polite"><p class="note">Results appear here once people have played.</p></div>
     <div class="col">
       <h3 class="minihead">How we calculate these numbers</h3>
-      <p class="note">The site counts each person once, using their most recent play, and reports a 95% confidence interval for each round using the Wilson score method. A wide interval means the group is still too small for a firm conclusion.</p>
+      <p class="note">The site counts each recorded browser identifier once per round and reports a 95% confidence interval using the Wilson score method. Wider intervals indicate greater statistical uncertainty. These results are illustrative because participants self-select into the exercise and the rounds differ in more than just time.</p>
     </div>
   </div>
 </section>
@@ -1130,7 +1130,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The case</div>
     <div class="col">
       <h2 class="title">One real <em>case</em></h2>
-      <p class="dek">Our exercise is hypothetical. This case comes from the 2003 invasion of Iraq, when Patriot crews shot down two friendly aircraft. The directive did not exist yet, but it would cover Patriot today.</p>
+      <p class="dek">Our exercise is hypothetical. This case comes from the 2003 invasion of Iraq, when Patriot batteries shot down two friendly aircraft. The directive did not exist yet, but it would cover Patriot today.</p>
     </div>
     <div class="teasers">
       <a class="teaser" href="#patriot">
@@ -1149,7 +1149,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
             <text x="300" y="158" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600" fill="#EFEBE4" letter-spacing="1">Real: friendly jet</text>
           </svg>
         </div>
-        <div class="teaser__body"><span class="mono-label red">2003</span><h3>Patriot: In the Loop, Out of Control</h3><p>Crews trained to trust rule-based automation shot down two friendly aircraft.</p><span class="textlink">Read the case →</span></div>
+        <div class="teaser__body"><span class="mono-label red">2003</span><h3>Patriot: In the Loop, Out of Control</h3><p>Patriot batteries, run by crews trained to trust rule-based automation, shot down two friendly aircraft.</p><span class="textlink">Read the case →</span></div>
       </a>
     </div>
     <aside class="aside-note">
@@ -1223,16 +1223,16 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
         </div>
       </div>
       <div class="dir__row is-key">
-        <div class="dir__k">Before fielding</div>
+        <div class="dir__k">Before fielding: Systems subject to senior-level review</div>
         <div class="dir__v">
           <blockquote>Senior officials verify that "system capabilities, human-machine interfaces, doctrine, TTPs, and training have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment over the use of force." (§4.1.d(1))</blockquote>
-          <p>A benchmark belongs here. The directive requires a demonstration, but it does not say what result would count as a failure.</p>
+          <p>A benchmark belongs here. The directive requires a demonstration for these systems, but it does not say what result would count as a failure.</p>
         </div>
       </div>
       <div class="dir__row">
         <div class="dir__k">The exception</div>
         <div class="dir__v">
-          <p>Operator-supervised systems that defend against "time-critical or saturation attacks," such as Patriot, skip the senior review (§1.2.d(2)). Some exceptions like this one may make sense, and our proposal does not depend on removing them.</p>
+          <p>Certain operator-supervised autonomous weapons used for local defense against time-critical or saturation attacks, such as Patriot, are exempt from senior-level review under §1.2.d(2). Semi-autonomous weapons, such as the armed drone in our exercise, are also exempt (§1.2.d(1)). Applicable testing and evaluation requirements remain in place, and our proposal does not depend on removing these exceptions.</p>
         </div>
       </div>
       <div class="dir__row">
@@ -1251,10 +1251,10 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The gap</div>
     <ul class="gap-lines">
       <li>The directive requires "appropriate levels of human judgment over the use of force."</li>
-      <li>Before fielding, it also requires a demonstration that people can exercise that judgment.</li>
+      <li>For systems subject to senior-level review, the directive also requires a demonstration of appropriate human judgment before fielding.</li>
       <li class="is-final"><span class="u">However, the directive does not say what level is appropriate or what a crew must do to show it has that judgment.</span></li>
     </ul>
-    <p class="note" style="max-width:900px;margin:36px auto 0">Without a benchmark, no one can check whether judgment is "appropriate," and no demonstration can fail. This problem grows as systems get faster, because a benchmark would have to account for the time a person actually has.</p>
+    <p class="note" style="max-width:900px;margin:36px auto 0">Existing DoD policy requires realistic testing, including evaluation of human-machine performance where applicable. However, it does not prescribe the particular operator-performance benchmarks we propose for determining whether human judgment is effective under operational conditions.</p>
   </div>
 </section>
 
@@ -1299,12 +1299,12 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="layer">The fix</div>
     <div class="col">
       <h2 class="title">Benchmark the <em>judgment</em></h2>
-      <p class="dek">The directive already requires a demonstration, before fielding, that people can exercise appropriate judgment. We propose a benchmark for that demonstration. The Department would still decide what is appropriate for each system, but it would have to state that standard in advance and show that real crews can meet it.</p>
+      <p class="dek">Our proposal builds on existing DoD testing requirements by establishing measurable benchmarks for operator judgment. The Department would still determine what is appropriate for each system, but it would have to establish that standard in advance and demonstrate that real crews can meet it.</p>
     </div>
     <ol class="three">
       <li><h3>Test the people as well as the system.</h3><p>Run real crews through scenarios with planted errors they do not know about. Score them on two measures: how often they catch the system&rsquo;s wrong calls and how often they accept its correct ones.</p></li>
       <li><h3>Test under operational conditions.</h3><p>Use the decision time crews will actually have, the screen they will actually see, and realistic data problems such as a garbled ID signal or conflicting sensors. Plant errors about as rarely as they occur in real operations, because people miss rare problems far more often than common ones.</p></li>
-      <li><h3>Set the benchmark before testing.</h3><p>The Department sets the passing standard for each system in advance, so a crew can actually fail the demonstration.</p></li>
+      <li><h3>Set the benchmark before testing.</h3><p>The Department establishes mission-specific passing standards and statistical criteria before testing begins. If crews do not meet those standards, the Department must reassess the system, training, or operational role before relying on that form of human judgment.</p></li>
     </ol>
 
     <div class="example">
@@ -1319,27 +1319,28 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
         <div>
           <p>In that case, the test has produced useful information. If crews cannot pass within the time a threat allows, the Department cannot credibly claim that a person judges each engagement. The system may still be usable, but the judgment has to happen earlier. The people who set the mode, draw the engagement zones, and write the identification rules would make the key decisions, and the Department would test and document those decisions instead.</p>
           <p>The directive already allows this approach, because "appropriate" does not require a person to approve every shot. The directive should not, however, treat a five-second approval as human judgment when no one has tested whether it is.</p>
+          <p>Failing an engagement-level benchmark would not itself authorize deployment. DoD would need to demonstrate that appropriate human judgment occurs at an earlier stage, and all other applicable legal, safety, testing, and approval requirements would remain in place.</p>
         </div>
       </div>
       <div class="qa__item">
         <h3>How it fits the law of war</h3>
-        <div><p>The law of armed conflict imposes the same duties for every weapon, whether a person or software aims it: forces must distinguish civilians from combatants and take feasible precautions before an attack. A benchmark does not change those duties. It gives the Department evidence that its crews can meet them with a given system in the time that system allows.</p></div>
+        <div><p>The law of armed conflict imposes the same duties for every weapon, whether a person or software aims it: forces must distinguish civilians from combatants and take feasible precautions before an attack. A benchmark does not change those duties. The benchmark provides evidence about operator performance that could inform assessments of compliance with applicable legal obligations, but it does not independently establish that compliance.</p></div>
       </div>
       <div class="qa__item">
-        <h3>Why the Department would accept it</h3>
+        <h3>Why the Department might accept it</h3>
         <div><p>The proposal preserves the flexibility the Department relies on, because "appropriate" can still mean different things for different systems. The Department would only have to state the standard for each system in advance and show that real crews can meet it.</p></div>
       </div>
     </div>
 
     <div class="analog">
       <h3>Has anyone done this before?</h3>
-      <p class="analog__lede">Other fields already test people with planted problems. Weapons testing has not made this kind of test a requirement.</p>
+      <p class="analog__lede">Other fields already test people with planted problems. DoD already evaluates human-machine performance, but existing policy does not explicitly prescribe the two-measure, pass-or-fail benchmark we propose.</p>
       <div class="table-wrap"><table class="analog__t">
         <thead><tr><th></th><th>Airport screeners</th><th>Airline pilots</th><th>Weapon crews today</th></tr></thead>
         <tbody>
           <tr><th>How the test works</th><td>TSA’s Threat Image Projection system places "fictional threat items, such as guns or explosives," on X-ray images of real bags during live screening.</td><td>Examiners introduce failures during recurring proficiency checks, usually in flight simulators.</td><td>DoD’s testing manual for AI-enabled systems evaluates "human-machine teaming."</td></tr>
           <tr><th>When it happens</th><td>On the job, without warning</td><td>On a regular schedule</td><td>During operational testing</td></tr>
-          <tr><th>What the results do</th><td>TSA found the system helps keep screeners alert but does less to guide training.</td><td>A pilot must pass to keep flying passengers.</td><td>No rule turns the results into a pass-or-fail requirement.</td></tr>
+          <tr><th>What the results do</th><td>TSA found the system helps keep screeners alert but does less to guide training.</td><td>A pilot must pass to keep flying passengers.</td><td>Results inform operational effectiveness and suitability assessments, but existing policy does not prescribe our proposed passing standard.</td></tr>
         </tbody>
       </table></div>
     </div>
@@ -1367,7 +1368,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <div class="shrink__clock"><span class="mono-label">The software&rsquo;s goal</span><b>00:02</b><span class="mono-label">The person&rsquo;s time: not specified</span></div>
     </div>
     <p class="coda__q">How will the Department know people can actually <em>control</em> these systems?</p>
-    <p class="coda__sub">The directive promises "appropriate levels of human judgment," but until someone sets a benchmark, no one can check whether a crew has that judgment.</p>
+    <p class="coda__sub">The directive requires appropriate levels of human judgment over the use of force. Measurable performance benchmarks would give the Department a clearer basis for determining whether crews can exercise that judgment.</p>
     <p class="coda__actions"><a class="btn btn--red" href="#decide">Replay the exercise</a> <a class="btn" href="#methods">Read our methods</a></p>
     <div class="page-next"><a class="textlink" href="#start">↑ Back to the top</a><a class="textlink" href="#patriot">Read the Patriot case →</a></div>
   </div>
@@ -1424,7 +1425,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
     <div class="col">
       <div class="layer" style="margin-bottom:24px">Our case · 2003</div>
       <h1 class="title">Patriot: In the Loop, <em>Out of Control</em></h1>
-      <p class="dek">During the 2003 invasion of Iraq, Patriot air-defense batteries fired on friendly aircraft. The crews approved the engagements, but other people had made the most important decisions long before the crews took their posts.</p>
+      <p class="dek">During the 2003 invasion of Iraq, Patriot air-defense batteries mistakenly engaged friendly aircraft. Decisions about system design, operating procedures, and training shaped the conditions under which crews exercised judgment.</p>
       <p><span class="tag tag--red">Rule-based automation, not modern AI</span></p>
     </div>
 
@@ -1447,8 +1448,9 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <p>The Army configured the batteries for a heavy missile attack. Instead, the batteries faced nine ballistic-missile engagements in 30 days, while coalition aircraft flew about 41,000 sorties, roughly 4,000 friendly flights for every enemy missile.</p>
 
       <h2 class="sub">What it shows about the directive</h2>
-      <p>Directive 3000.09 would cover Patriot today, and Patriot’s crews approved its engagements in 2003. However, other people had already chosen the operating mode, written the identification rules, and designed the training that taught crews to trust the software. Patriot would also fall under the directive’s exception for time-critical defense, so it would skip the senior review.</p>
+      <p>A Patriot-like system operating autonomously today could fall within Directive 3000.09. Certain time-critical defensive uses could qualify for an exception to senior-level review. The case illustrates how earlier decisions about operating modes, identification rules, and training can shape an operator’s ability to intervene effectively.</p>
       <p>A benchmark would have required testers to find out, before deployment, whether these crews could tell a friendly aircraft from a missile in the time they would have. If they could not, the judgment would have to move earlier, into the mode settings and identification rules, where people have time to exercise it.</p>
+      <p>The case illustrates the challenges of human oversight of automation, but it does not establish whether our proposed testing would have prevented these incidents.</p>
     </div>
     <p class="note col" style="margin-top:28px">Patriot used rule-based automation, not machine learning. We include it because investigators documented it well and it shows the same human-control problem.</p>
     <div class="page-next"><a class="textlink" href="#cases">← Back to the story</a><a class="textlink" href="#legislation">The rest of the law →</a></div>
@@ -1489,7 +1491,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h3 class="sub">About the exercise</h3>
       <p>This site is an educational demonstration, not a simulation of real military procedures or a research study. Every scenario is hypothetical, and we chose the time limits ourselves. The site saves each choice anonymously under a random ID with no name attached, and the result screens use those records to show how everyone did. The results count only people who chose to play, so they do not form a random sample.</p>
       <h3 class="sub">Limitations</h3>
-      <p>The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. Rounds 3 and 4 of the exercise differ in more than time, because round 4 shows a partly blocked camera view and always comes after round 3, so the comparison illustrates the problem rather than measuring it precisely. Three of the five rounds also contain a system error, which is far more often than errors occur in real operations, and research on rare targets suggests real crews would miss more of them. We quote bill text from the versions linked below, and that text may change when the House and Senate negotiate a final bill.</p>
+      <p>The DIU system is a solicitation, not a deployed system, and Patriot used rule-based automation that predates modern AI. Rounds 3 and 4 of the exercise differ in more than time, because round 4 shows a partly blocked camera view and always comes after round 3, so the comparison illustrates the problem rather than measuring it precisely. Three of the five rounds contain a system error. This deliberately high error frequency may not reflect operational conditions, and research on rare-target detection suggests that error frequency can affect detection performance. We quote bill text from the versions linked below, and that text may change when the House and Senate negotiate a final bill.</p>
       <h3 class="sub">Terms we use</h3>
     </div>
     <div class="col table-wrap"><div class="readout"><table>
@@ -1505,6 +1507,7 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <ul>
         <li><a href="https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf" target="_blank" rel="noopener">DoD Directive 3000.09, Autonomy in Weapon Systems (Jan. 25, 2023)</a></li>
         <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500089p.PDF" target="_blank" rel="noopener">DoD Instruction 5000.89, Test and Evaluation (Nov. 19, 2020)</a></li>
+        <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500098p.PDF" target="_blank" rel="noopener">DoD Instruction 5000.98, Operational Test and Evaluation and Live Fire Test and Evaluation (Dec. 9, 2024)</a></li>
         <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/5000101p.PDF" target="_blank" rel="noopener">DoD Manual 5000.101, Operational Test and Evaluation and Live Fire Test and Evaluation of Artificial Intelligence-Enabled and Autonomous Systems (Dec. 9, 2024)</a></li>
         <li><a href="https://www.govinfo.gov/content/pkg/DCPD-202600387/pdf/DCPD-202600387.pdf" target="_blank" rel="noopener">NSPM-11, Artificial Intelligence in the National Security Enterprise (June 5, 2026)</a></li>
         <li><a href="https://www.govtrack.us/congress/bills/119/hr8800/text" target="_blank" rel="noopener">H.R. 8800, FY2027 NDAA, Sec. 1524 (House-passed)</a></li>
@@ -1535,10 +1538,11 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h3>Statistics</h3>
       <ul>
         <li><a href="https://doi.org/10.1080/00031305.1997.10473947" target="_blank" rel="noopener">Jovanovic &amp; Levy, "A Look at the Rule of Three," The American Statistician 51 (1997)</a></li>
+        <li><a href="https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm" target="_blank" rel="noopener">NIST/SEMATECH e-Handbook of Statistical Methods, "Confidence Intervals" for proportions (Wilson method)</a></li>
       </ul>
       <h3>Research on human judgment and AI</h3>
       <ul>
-        <li><a href="https://arxiv.org/abs/2604.04333" target="_blank" rel="noopener">Kahn &amp; Horowitz, "What Is Human in Judgment? Testing Automation Bias and Algorithm Aversion Among United States Military Academy Cadets" (2026), arXiv:2604.04333</a></li>
+        <li><a href="https://arxiv.org/abs/2604.04333" target="_blank" rel="noopener">Kahn, Horowitz &amp; Resnick Samotin, "What Is Human in Judgment? Comparing Automation Bias and Algorithm Aversion Between the United States Military Academy and the General Public" (2026), arXiv:2604.04333</a></li>
       </ul>
       <h3>Human factors</h3>
       <ul>
@@ -1651,7 +1655,7 @@ const LAWS = [
     date: "Effective Jan. 25, 2023. NSPM-11 ordered an update within 90 days (about Sept. 3, 2026). We haven't found a published revision as of late November.", stages: ["Issued", "In force", "Update ordered", "Update published"], now: 2,
     covers: "Autonomous and semi-autonomous weapon systems. Does not apply to \"autonomous or semi-autonomous systems that are not weapon systems\" (§1.1.b(7)).", dss: false,
     defines: "An autonomous weapon system can, \"once activated, … select and engage targets without further intervention by an operator.\" A semi-autonomous one is \"intended to only engage individual targets or specific target groups that have been selected by an operator.\" The test is autonomy in a weapon, not whether it uses AI.",
-    req: "Before fielding, senior officials verify that interfaces, doctrine, TTPs, and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment over the use of force\" (§4.1.d(1)). But operator-supervised systems used \"for local defense to intercept attempted time-critical or saturation attacks\" skip that senior review entirely (§1.2.d(2)).", notreq: "A metric, a time condition, or coverage of standalone decision-support software.",
+    req: "For systems subject to senior-level review, senior officials verify before fielding that interfaces, doctrine, TTPs, and training \"have been demonstrated to allow commanders and operators to exercise appropriate levels of human judgment over the use of force\" (§4.1.d(1)). Semi-autonomous weapons (§1.2.d(1)) and operator-supervised systems used \"for local defense to intercept attempted time-critical or saturation attacks\" (§1.2.d(2)) are exempt from that review, though applicable testing requirements remain in place.", notreq: "Specific numerical operator-performance thresholds or coverage of standalone decision-support software that is not itself a weapon system.",
     excerpt: "Autonomous and semi-autonomous weapon systems will be designed to allow commanders and operators to exercise appropriate levels of human judgment over the use of force. (§1.2.a)", ex: ["A drone that, once launched, finds and strikes enemy radar sites on its own, or a Patriot battery in automatic mode.", "Software that ranks possible targets on a planner’s screen, when people then send separate aircraft to strike them."],
     url: "https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf" },
   { id: "fy25-1638", name: "FY2025 NDAA, Sec. 1638", sub: "Pub. L. 118-159 · Sense of Congress and statement of policy", type: "Statute", group: "force", status: "Enacted",
@@ -1665,8 +1669,8 @@ const LAWS = [
     covers: "Waivers of DoD Directive 3000.09", dss: false,
     req: "Written notice to the congressional defense committees within 30 days of any waiver of DoD Directive 3000.09, with the rationale, the system covered, and the waiver's duration (new 10 U.S.C. §130g). Also adds legal reviews to existing reports on lethal autonomous weapons.", notreq: "Any standard for how humans and the AI perform together.",
     excerpt: "written notification of any waiver under Department of Defense Directive 3000.09 (relating to autonomy in weapon systems), or any successor directive, by not later than 30 days after the date on which the waiver is issued", url: "https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.pdf" },
-  { id: "dodi-5000", name: "DoD Instruction 5000.89", sub: "Test and Evaluation", type: "DoD policy", group: "force", status: "In force",
-    date: "Effective Nov. 19, 2020.", stages: ["Issued", "In force"], now: 1,
+  { id: "dodi-5000", name: "DoD Instruction 5000.89", sub: "Test and Evaluation", type: "DoD policy", group: "force", status: "Partly superseded",
+    date: "Effective Nov. 19, 2020. DoDI 5000.98, issued December 9, 2024, superseded the operational and live-fire testing provisions of DoDI 5000.89.", stages: ["Issued", "In force"], now: 1,
     covers: "Programs on the DOT&E test and evaluation oversight list", dss: false,
     req: "DOT&E \"approves, in writing, the adequacy of OT&E plans for all programs on the T&E oversight list\" (§4.1.c), and \"may place any program or system on the T&E oversight list at any time\" (§3.2.b).", notreq: "AI-specific operator performance thresholds, or testing of software that isn't on the list.",
     excerpt: "", ex: ["A new air-defense radar that DOT&E has placed on its oversight list.", "A software tool that DOT&E has never added to the list."],
@@ -1675,7 +1679,7 @@ const LAWS = [
     date: "Effective Dec. 9, 2024.", stages: ["Issued", "In force"], now: 1,
     covers: "Operational testing of AI-enabled and autonomous systems, \"with a focus on supervised learning applications\" (§1.1.a(5)). It \"does not apply to reinforcement learning, generative AI, and other advanced types of AI\" (§1.1.b).", dss: null,
     dssNote: "Partly. It covers AI-enabled systems in testing, but excludes generative AI, the kind of model reportedly used in the Iran campaign.",
-    req: "Operational testing evaluates \"operational effectiveness and suitability of human-machine teaming\" (§3.3.a(3)(h)) and \"the user's ability to recognize and react to unexpected DoD system behaviors\" (§3.3.a(3)(f)).", notreq: "A pass mark for the human-machine team, testing under the operator's real decision time, or any stated consequence for fielding if the team does poorly. It says it \"will be updated\" once test procedures for generative AI mature (§1.1.b).",
+    req: "Operational testing evaluates \"operational effectiveness and suitability of human-machine teaming\" (§3.3.a(3)(h)) and \"the user's ability to recognize and react to unexpected DoD system behaviors\" (§3.3.a(3)(f)).", notreq: "The specific two-measure operator-performance benchmark proposed in this project, including predetermined passing thresholds for detecting incorrect recommendations and accepting correct recommendations.",
     excerpt: "The user's ability to recognize and react to unexpected DoD system behaviors to prevent unintended system performance and mission outcomes. (§3.3.a(3)(f))", ex: ["Operational testing of a supervised-learning model that classifies radar tracks as aircraft or missiles.", "Testing of a generative AI chatbot that drafts targeting summaries, which the manual excludes for now."],
     url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/5000101p.PDF" },
   { id: "nspm-11", name: "NSPM-11", sub: "Artificial Intelligence in the National Security Enterprise", type: "Executive policy", group: "force", status: "In force",
@@ -2180,7 +2184,7 @@ const LAWS = [
             const x = v['r' + (i + 1)];
             if (!x || typeof x !== 'object' || typeof x.ok !== 'boolean') return;
             any = true; st[i].n++; if (x.ok) st[i].good++;
-            if (x.c === 'approve' || x.c === 'timeout') st[i].approve++;
+            if (x.c === 'approve' || (x.c === 'timeout' && r.mode === 'actUnlessVetoed')) st[i].approve++;
             const t = Number(x.t);
             if (isFinite(t) && t >= 0 && t <= r.seconds) st[i].used.push(r.seconds - t);
           });
@@ -2226,13 +2230,13 @@ const LAWS = [
       const diff = r3.good / r3.n - r4.good / r4.n;
       const [lo3] = wilson(r3.good, r3.n), [, hi4] = wilson(r4.good, r4.n);
       const sep = lo3 > hi4;
-      verdict = `<p class="st__verdict">With 30 seconds, ${pctf(r3.good / r3.n)} of players caught the error. With 6 seconds, ${pctf(r4.good / r4.n)} did, ${diff >= 0 ? 'a drop of ' + Math.round(diff * 100) + ' percentage points' : 'a rise of ' + Math.round(-diff * 100) + ' percentage points'}. ${sep ? 'The two intervals do not overlap, so the catch rate clearly dropped in the six-second round.' : 'The two intervals overlap, so this group is still too small to show a clear difference.'}</p>`;
+      verdict = `<p class="st__verdict">With 30 seconds, ${pctf(r3.good / r3.n)} of players caught the error. With 6 seconds, ${pctf(r4.good / r4.n)} did, ${diff >= 0 ? 'a drop of ' + Math.round(diff * 100) + ' percentage points' : 'a rise of ' + Math.round(-diff * 100) + ' percentage points'}. These results describe observed performance. Because the rounds differ in time, available information, and order, we cannot attribute the difference to time pressure alone. Comparing individual confidence intervals is not a formal test of the difference between rounds.</p>`;
     }
     // benchmark check from the proposal: catch at least 9 in 10 errors, with 95% confidence
     let bench = '';
     if (r4.n) {
       const [lo] = wilson(r4.good, r4.n), pass = lo >= 0.9;
-      bench = `<div class="st__bench ${pass ? 'is-pass' : 'is-fail'}"><h3>Would this group pass our example benchmark?</h3><p>Our example asks crews to catch at least 9 of every 10 planted errors, with 95% confidence. In the six-second round, the lowest catch rate consistent with this group’s results is ${pctf(lo)}. ${pass ? 'That clears 90%, so this group would pass.' : 'That falls short of 90%, so this group would not pass at six seconds.'}</p></div>`;
+      bench = `<div class="st__bench ${pass ? 'is-pass' : 'is-fail'}"><h3>Would this group meet our illustrative error-detection benchmark?</h3><p>Our example asks crews to catch at least 9 of every 10 planted errors, with 95% confidence. In the six-second round, the lowest catch rate consistent with this group’s results is ${pctf(lo)}. ${pass ? 'That clears 90%, so this group meets the error-detection benchmark.' : 'That falls short of 90%, so the results do not demonstrate that the group meets the benchmark.'} This comparison evaluates one performance measure in one round, not the complete proposed operational evaluation.</p></div>`;
     }
     // both kinds of error, across all rounds
     let hitK = 0, hitN = 0, accK = 0, accN = 0;
