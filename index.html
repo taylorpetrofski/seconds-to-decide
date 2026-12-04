@@ -1506,7 +1506,6 @@ h3.sub { font-family: var(--mono); font-size: 13px; font-weight: 600; letter-spa
       <h3>Law and policy</h3>
       <ul>
         <li><a href="https://www.esd.whs.mil/portals/54/documents/dd/issuances/dodd/300009p.pdf" target="_blank" rel="noopener">DoD Directive 3000.09, Autonomy in Weapon Systems (Jan. 25, 2023)</a></li>
-        <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500089p.PDF" target="_blank" rel="noopener">DoD Instruction 5000.89, Test and Evaluation (Nov. 19, 2020)</a></li>
         <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500098p.PDF" target="_blank" rel="noopener">DoD Instruction 5000.98, Operational Test and Evaluation and Live Fire Test and Evaluation (Dec. 9, 2024)</a></li>
         <li><a href="https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodm/5000101p.PDF" target="_blank" rel="noopener">DoD Manual 5000.101, Operational Test and Evaluation and Live Fire Test and Evaluation of Artificial Intelligence-Enabled and Autonomous Systems (Dec. 9, 2024)</a></li>
         <li><a href="https://www.govinfo.gov/content/pkg/DCPD-202600387/pdf/DCPD-202600387.pdf" target="_blank" rel="noopener">NSPM-11, Artificial Intelligence in the National Security Enterprise (June 5, 2026)</a></li>
@@ -1669,12 +1668,14 @@ const LAWS = [
     covers: "Waivers of DoD Directive 3000.09", dss: false,
     req: "Written notice to the congressional defense committees within 30 days of any waiver of DoD Directive 3000.09, with the rationale, the system covered, and the waiver's duration (new 10 U.S.C. §130g). Also adds legal reviews to existing reports on lethal autonomous weapons.", notreq: "Any standard for how humans and the AI perform together.",
     excerpt: "written notification of any waiver under Department of Defense Directive 3000.09 (relating to autonomy in weapon systems), or any successor directive, by not later than 30 days after the date on which the waiver is issued", url: "https://www.congress.gov/119/plaws/publ60/PLAW-119publ60.pdf" },
-  { id: "dodi-5000", name: "DoD Instruction 5000.89", sub: "Test and Evaluation", type: "DoD policy", group: "force", status: "Partly superseded",
-    date: "Effective Nov. 19, 2020. DoDI 5000.98, issued December 9, 2024, superseded the operational and live-fire testing provisions of DoDI 5000.89.", stages: ["Issued", "In force"], now: 1,
-    covers: "Programs on the DOT&E test and evaluation oversight list", dss: false,
-    req: "DOT&E \"approves, in writing, the adequacy of OT&E plans for all programs on the T&E oversight list\" (§4.1.c), and \"may place any program or system on the T&E oversight list at any time\" (§3.2.b).", notreq: "AI-specific operator performance thresholds, or testing of software that isn't on the list.",
-    excerpt: "", ex: ["A new air-defense radar that DOT&E has placed on its oversight list.", "A software tool that DOT&E has never added to the list."],
-    url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500089p.PDF" },
+  { id: "dodi-5000-98", name: "DoD Instruction 5000.98", sub: "Operational Test and Evaluation and Live Fire Test and Evaluation", type: "DoD policy", group: "force", status: "In force",
+    date: "Effective Dec. 9, 2024. It replaced the operational and live-fire testing rules in DoDI 5000.89 (2020).", stages: ["Issued", "In force"], now: 1,
+    covers: "Operational and live-fire testing of DoD systems acquired through the Defense Acquisition System on any acquisition pathway, plus some non-standard systems such as the Missile Defense System (§1.1).", dss: null,
+    req: "Operational testing must evaluate the fielded system \"with trained operators\" in operationally relevant and representative conditions (§3.3.b), and initial operational testing must use trained operators \"in dedicated field tests conducted under realistic combat conditions\" (§3.3.j(3)(d)). For programs on DOT&E's oversight list, DOT&E approves the test plans, and testing \"will not be conducted until the DOT&E has approved the adequacy of the test plan\" (§3.9.b(2)).",
+    notreq: "A numeric pass-or-fail standard for operator performance, or a specific policy on human-machine teaming. Human-systems integration appears only as a specialty on the test planning team (§3.7.b(2)(n)).",
+    excerpt: "must use trained operators including cyber defenders, if applicable, in dedicated field tests conducted under realistic combat conditions (§3.3.j(3)(d))",
+    ex: ["Operational testing of a new air-defense system, with trained crews in realistic combat conditions.", "Early lab testing of whether the system works as built, which counts as developmental testing and still falls under DoDI 5000.89."],
+    url: "https://www.esd.whs.mil/Portals/54/Documents/DD/issuances/dodi/500098p.PDF" },
   { id: "dodm-5000-101", name: "DoD Manual 5000.101", sub: "Operational and Live Fire Test and Evaluation of AI-Enabled and Autonomous Systems", type: "DoD policy", group: "force", status: "In force",
     date: "Effective Dec. 9, 2024.", stages: ["Issued", "In force"], now: 1,
     covers: "Operational testing of AI-enabled and autonomous systems, \"with a focus on supervised learning applications\" (§1.1.a(5)). It \"does not apply to reinforcement learning, generative AI, and other advanced types of AI\" (§1.1.b).", dss: null,
